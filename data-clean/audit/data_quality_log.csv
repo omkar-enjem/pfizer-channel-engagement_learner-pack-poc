@@ -1,0 +1,31 @@
+id,area,file,column,issue,rows_affected,action,basis
+DQ-01,cleaning,stockist_master,appointed_on,"blank: not migrated for stockists active before Apr 2024 (01 p3 s5.3, documented)",150,left blank,documented
+DQ-02,cleaning,stockist_master,city,blank,4,left blank,blank left as is
+DQ-03,cleaning,batch_master,mfg_date,mixed date formats (ISO / dd-Mon-yyyy / dd-mm-yyyy),64,parsed to one date type,format fixed
+DQ-04,cleaning,batch_master,expiry_date,mixed date formats (ISO / dd-Mon-yyyy / dd-mm-yyyy),68,parsed to one date type,format fixed
+DQ-05,cleaning,batch_master,mfg_site,blank (all others are GOA-01),13,left blank,blank left as is
+DQ-06,cleaning,primary_sales,stockist_code,lowercase code,1323,uppercased (spaces were stripped on load),format fixed
+DQ-07,cleaning,primary_sales,invoice_date,mixed date formats (ISO / dd-Mon-yyyy / dd-mm-yyyy),12266,parsed to one date type,format fixed
+DQ-08,cleaning,primary_sales,net_value_inr,"numbers stored as text with commas (137,112.00)",5364,converted to numbers,format fixed
+DQ-09,cleaning,primary_sales,scheme_code,no scheme written as blank / NA / -,81087,set to 'NO_SCHEME',open question
+DQ-10,cleaning,primary_sales,(row),"exact duplicate rows after normalisation; value INR 40,677,069",746,dropped (kept first); see audit/dropped_rows_*.csv,duplicates removed
+DQ-11,cleaning,primary_sales,invoiced_qty,"zero-invoiced line, blank batch = line not supplied (01 p3 s5.4, documented)",2628,kept; flagged is_cancelled_line,documented
+DQ-12,cleaning,primary_sales,ordered_qty,"blank on later rows of a split order line (01 p3 s5.4, documented; every one has an ordered_qty on another row of the same invoice+SKU)",3043,"left blank; flagged split_line_continuation; test short supply per order line (invoice_no+sku_code), not per row",documented
+DQ-13,cleaning,primary_sales,invoice_no+sku+batch,same batch repeated within one order line (split picks; invoiced qty per line never exceeds ordered),5718,kept; flagged same_batch_split_pick; NOT an error,not an error
+DQ-14,cleaning,expiry_claims,stockist_code,lowercase code,62,uppercased (spaces were stripped on load),format fixed
+DQ-15,cleaning,expiry_claims,sku_code,hyphen form PFL-1301,143,hyphen removed,format fixed
+DQ-16,cleaning,expiry_claims,batch_no,lowercase batch,92,uppercased,format fixed
+DQ-17,cleaning,expiry_claims,original_invoice_ref,INV-S02/.. instead of INV/S02/..,217,standardised to INV/,format fixed
+DQ-18,cleaning,expiry_claims,claim_date,mixed date formats (ISO / dd-Mon-yyyy / dd-mm-yyyy),581,parsed to one date type,format fixed
+DQ-19,cleaning,expiry_claims,expiry_date_as_claimed,mixed date formats (ISO / dd-Mon-yyyy / dd-mm-yyyy),687,parsed to one date type,format fixed
+DQ-20,cleaning,expiry_claims,credit_note_date,mixed date formats (ISO / dd-Mon-yyyy / dd-mm-yyyy),541,parsed to one date type,format fixed
+DQ-21,cleaning,expiry_claims,credit_value_inr,numbers stored as text with commas,240,converted to numbers,format fixed
+DQ-22,cleaning,expiry_claims,claim_value_inr,blank,135,left blank; separate column claim_value_derived_inr = qty x sku_master PTS (01 p3 s5.6 Values at PTS),blank left as is
+DQ-23,cleaning,expiry_claims,(row),"exact duplicate rows after normalisation; value INR 333,362",23,dropped (kept first); see audit/dropped_rows_*.csv,duplicates removed
+DQ-24,cleaning,cnf_stock_snapshot,cnf_code,CFE01 instead of CF-E01,165,hyphen inserted,format fixed
+DQ-25,cleaning,cnf_stock_snapshot,qty_on_hand_packs,"numbers stored as text with commas (e.g. 1,234)",265,converted to numbers,format fixed
+DQ-26,cleaning,cnf_stock_snapshot,batch_no+expiry_date,"blank batch with qty 0 = SKU out of stock at the C&F (01 p3 s5.5, documented)",270,kept; flagged is_stockout_row,documented
+DQ-27,cleaning,cnf_stock_snapshot,qty_on_hand_packs,same date/C&F/SKU/batch with different qty,1683,"BOTH kept, flagged qty_conflict; not summed; ask client",open question
+DQ-28,cleaning,claim_emails,stockist_code_by_mailbox_rule,blank (sender not matched),2,left blank,blank left as is
+DQ-29,link check,expiry_claims,expiry_claims.batch_no -> batch_master,EXPLAINED in 3.4d: batches older than the data window,971,kept; explained in 3.4d,documented
+DQ-30,open question,primary_sales,pts_inr,"Extract holds one price per SKU, so PTS on the claim date (R5) cannot be tested",0,record as a limit,limit

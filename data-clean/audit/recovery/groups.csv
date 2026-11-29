@@ -1,0 +1,5 @@
+group,claims,amount,credited,pending
+G1 breaks a written rule,336,0.9,0.69,0.21
+G2 linked to a scheme batch,1416,4.13,3.47,0.67
+G3 the rest,542,0.4,0.32,0.08
+Total,2294,5.44,4.48,0.96

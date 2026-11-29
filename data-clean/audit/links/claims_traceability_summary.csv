@@ -1,0 +1,5 @@
+trace_category,claims,value_inr,share_of_claims_%,value_inr_lakh
+A traceable: invoice ref found in sales,2856,57976862.4,63.4,579.8
+B traceable by stockist+batch only (no invoice ref),676,13272852.2,15.0,132.7
+"C older batch: ref given, invoice not in extract",768,6868917.5,17.1,68.7
+D older batch: no invoice ref,203,1369157.1,4.5,13.7

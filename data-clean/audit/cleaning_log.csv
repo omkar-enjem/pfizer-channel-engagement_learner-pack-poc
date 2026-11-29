@@ -1,0 +1,29 @@
+file,column,issue,rows,action
+stockist_master,appointed_on,"blank: not migrated for stockists active before Apr 2024 (01 p3 s5.3, documented)",150,left blank
+stockist_master,city,blank,4,left blank
+batch_master,mfg_date,mixed date formats (ISO / dd-Mon-yyyy / dd-mm-yyyy),64,parsed to one date type
+batch_master,expiry_date,mixed date formats (ISO / dd-Mon-yyyy / dd-mm-yyyy),68,parsed to one date type
+batch_master,mfg_site,blank (all others are GOA-01),13,left blank
+primary_sales,stockist_code,lowercase code,1323,uppercased (spaces were stripped on load)
+primary_sales,invoice_date,mixed date formats (ISO / dd-Mon-yyyy / dd-mm-yyyy),12266,parsed to one date type
+primary_sales,net_value_inr,"numbers stored as text with commas (137,112.00)",5364,converted to numbers
+primary_sales,scheme_code,no scheme written as blank / NA / -,81087,set to 'NO_SCHEME'
+primary_sales,(row),"exact duplicate rows after normalisation; value INR 40,677,069",746,dropped (kept first); see audit/dropped_rows_*.csv
+primary_sales,invoiced_qty,"zero-invoiced line, blank batch = line not supplied (01 p3 s5.4, documented)",2628,kept; flagged is_cancelled_line
+primary_sales,ordered_qty,"blank on later rows of a split order line (01 p3 s5.4, documented; every one has an ordered_qty on another row of the same invoice+SKU)",3043,"left blank; flagged split_line_continuation; test short supply per order line (invoice_no+sku_code), not per row"
+primary_sales,invoice_no+sku+batch,same batch repeated within one order line (split picks; invoiced qty per line never exceeds ordered),5718,kept; flagged same_batch_split_pick; NOT an error
+expiry_claims,stockist_code,lowercase code,62,uppercased (spaces were stripped on load)
+expiry_claims,sku_code,hyphen form PFL-1301,143,hyphen removed
+expiry_claims,batch_no,lowercase batch,92,uppercased
+expiry_claims,original_invoice_ref,INV-S02/.. instead of INV/S02/..,217,standardised to INV/
+expiry_claims,claim_date,mixed date formats (ISO / dd-Mon-yyyy / dd-mm-yyyy),581,parsed to one date type
+expiry_claims,expiry_date_as_claimed,mixed date formats (ISO / dd-Mon-yyyy / dd-mm-yyyy),687,parsed to one date type
+expiry_claims,credit_note_date,mixed date formats (ISO / dd-Mon-yyyy / dd-mm-yyyy),541,parsed to one date type
+expiry_claims,credit_value_inr,numbers stored as text with commas,240,converted to numbers
+expiry_claims,claim_value_inr,blank,135,left blank; separate column claim_value_derived_inr = qty x sku_master PTS (01 p3 s5.6 Values at PTS)
+expiry_claims,(row),"exact duplicate rows after normalisation; value INR 333,362",23,dropped (kept first); see audit/dropped_rows_*.csv
+cnf_stock_snapshot,cnf_code,CFE01 instead of CF-E01,165,hyphen inserted
+cnf_stock_snapshot,qty_on_hand_packs,"numbers stored as text with commas (e.g. 1,234)",265,converted to numbers
+cnf_stock_snapshot,batch_no+expiry_date,"blank batch with qty 0 = SKU out of stock at the C&F (01 p3 s5.5, documented)",270,kept; flagged is_stockout_row
+cnf_stock_snapshot,qty_on_hand_packs,same date/C&F/SKU/batch with different qty,1683,"BOTH kept, flagged qty_conflict; not summed; ask client"
+claim_emails,stockist_code_by_mailbox_rule,blank (sender not matched),2,left blank

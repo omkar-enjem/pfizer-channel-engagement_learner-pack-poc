@@ -1,0 +1,21 @@
+check,rows_checked,problems,distinct_values,note,group,status
+primary_sales.sku_code -> sku_master,93063,0,0.0,,orphan check,OK
+primary_sales.stockist_code -> stockist_master,93063,0,0.0,,orphan check,OK
+primary_sales.batch_no -> batch_master,90435,0,0.0,,orphan check,OK
+expiry_claims.sku_code -> sku_master,4503,0,0.0,,orphan check,OK
+expiry_claims.stockist_code -> stockist_master,4503,0,0.0,,orphan check,OK
+expiry_claims.batch_no -> batch_master,4503,971,951.0,EXPLAINED in 3.4d: batches older than the data window,orphan check,EXPLAINED
+cnf_stock_snapshot.sku_code -> sku_master,5015,0,0.0,,orphan check,OK
+cnf_stock_snapshot.batch_no -> batch_master,4745,0,0.0,,orphan check,OK
+batch_master.sku_code -> sku_master,663,0,0.0,,orphan check,OK
+claim_emails.stockist_code -> stockist_master,28,0,0.0,,orphan check,OK
+primary_sales.cnf_code = stockist home C&F,93063,0,,,consistency check,OK
+expiry_claims.cnf_code = stockist home C&F,4503,0,,,consistency check,OK
+primary_sales: batch used with the SKU batch_master says,90435,0,,,consistency check,OK
+expiry_claims: batch used with the SKU batch_master says,3532,0,,,consistency check,OK
+cnf_stock_snapshot: batch used with the SKU batch_master says,4745,0,,,consistency check,OK
+cnf_stock_snapshot.expiry_date = batch_master.expiry_date,4745,0,,,consistency check,OK
+expiry_claims.expiry_date_as_claimed = batch_master.expiry_date,3532,0,,,consistency check,OK
+primary_sales.pts_inr = sku_master.pts_inr,93063,0,,price master is one flat price per SKU; see open question R5,consistency check,OK
+primary_sales: invoice date before batch manufacture,90435,0,,,consistency check,OK
+primary_sales: invoice date after batch expiry,90435,0,,,consistency check,OK

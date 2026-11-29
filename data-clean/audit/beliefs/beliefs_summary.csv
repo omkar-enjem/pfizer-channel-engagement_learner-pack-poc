@@ -1,0 +1,13 @@
+belief,claim,verdict,evidence,source
+B1,short and long at the same time,Supported,100 of 137 SKU-dates (22 of 54 without Lucknow) have a stock-out at one C&F and >2 months cover at another,"cnf_stock_snapshot, sku_master"
+B2,last-10-days doubling / month-one cliff,Supported,quarter-scheme SKUs: 39.4% in last 10 days vs 11.2% for other SKUs; month 1 17.4% vs month 3 51.8%,"primary_sales, 02 Annexure B"
+B3,schemes are not the problem,Not supported,scheme batches 2.711% of packs claimed vs 0.28% non-scheme (~10x); Rs 6.37 cr of Rs 7.31 cr traceable claim value; 3501 of 4472 claims traceable,"primary_sales, expiry_claims (claim_value_derived_inr)"
+B4,breakage worst in Odisha and Assam,Weak,"Odisha 0.061% (7 claims, 3 stockists), Assam 0.028% (7 claims) vs national 0.031%; breakage+short is only 374 claims","expiry_claims, primary_sales, stockist_master"
+B4b,repeat claims are common,Supported,"526 repeats, 98 probable duplicates (61 credited, Rs 11.1 lakh)",step4_rules.ipynb R4
+B5,Kolkata primary has fallen,Supported,"CF-E01 Rs 8.7 cr (first quarter) to Rs 7.5 cr (last), -14%; CF-N01/N02 rose",primary_sales
+B6,forecast error about 14%,Cannot test,no forecast file in the pack,04 / data-pack inventory
+B7,stockists load up on schemes then claim expiry,Partly,stockist-level correlation of scheme value and claim value = 0.83; payout and take-back terms not in data,"primary_sales, expiry_claims"
+B7b,"New Interpharm Guntur, about Rs 8 lakh in last week of Sep",Cannot test,"no stockist named Interpharm in stockist_master (matches: 0); 5 Guntur stockists exist, none shows a clear spike","stockist_master, primary_sales"
+B8a,"Amoxclav/Azithro stock-outs at Gurugram, Lucknow, Hyderabad",Supported at Gurugram and Lucknow; weaker at Hyderabad,"Order lines not supplied since Apr 2026 (all SKUs in brackets): Amoxclav Gurugram 33.3% (7.8), Lucknow 50.0% (15.7), Hyderabad 14.2% (6.1); Azithromycin Gurugram 30.3%, Lucknow 33.7%, Hyderabad 11.6%. Hyderabad is above its own normal but no worse than Chennai or Bhiwandi",primary_sales (from Apr 2026)
+B8b,"Ganesh Pharma Traders ~1,000 strips + ~150 free vs 500-600/month",Supported,"Sep 2026: 1000 invoiced + 148 free vs average 576/month before; same pattern at each quarter end (Mar, Jun)",primary_sales
+B9,Hooghly batch rule not live; old stock; godown full,Partly,"Kolkata holds the most stock (Rs 3.9 cr), oldest (median 294 days vs ~200), and every SKU holds 2+ batches (100% vs 0% to 55% elsewhere); godown fullness % not in data","cnf_stock_snapshot, batch_master"

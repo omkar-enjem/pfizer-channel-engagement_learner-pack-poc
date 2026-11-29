@@ -1,0 +1,9 @@
+file,rows_in,rows_dropped,rows_out,dropped_value_inr,cells_changed,rows_with_a_change,rows_flagged
+sku_master,36,0,36,0,0,0,0
+stockist_master,156,0,156,0,0,0,0
+batch_master,663,0,663,0,0,0,0
+primary_sales,93809,746,93063,40677069,93961,82682,11333
+expiry_claims,4526,23,4503,333362,1744,1452,984
+cnf_stock_snapshot,5015,0,5015,0,430,421,1953
+claim_emails,30,0,30,0,0,0,0
+TOTAL,104235,769,103466,41010431,96135,84555,14270

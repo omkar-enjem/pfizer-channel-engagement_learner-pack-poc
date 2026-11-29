@@ -1,0 +1,5 @@
+lever,what,amount,low,high,client must confirm,crore,range
+Stop now,pending claims that break a rule (firm),643502.3,643502.3,1362614.9000000001,Client confirms no approved exception,0.06,0.06 to 0.14
+Reclaim,credited claims that break a rule (firm),2546523.56,0.0,3438293.66,Client agrees to offset; checks for approved exceptions; settles which date is true,0.25,0.0 to 0.34
+Prevent every year,"all firm breaches, caught at intake",3190025.8600000003,3190025.8600000003,4800908.5600000005,"Pilot checks R1, R3, R4 when the claim arrives; some may be allowed by an exception we cannot see",0.32,0.32 to 0.48
+"Avoid, per 10% fewer claims",claims linked to scheme batches (G2),4132222.1569999997,2066111.0784999998,8264444.313999999,"A sensitivity, not a forecast. Needs a scheme change and the take-back terms (B7)",0.41,0.21 to 0.83

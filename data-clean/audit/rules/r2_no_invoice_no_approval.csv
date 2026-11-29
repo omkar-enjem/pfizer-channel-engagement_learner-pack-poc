@@ -1,0 +1,862 @@
+src_row,claim_no,claim_date,stockist_code,cnf_code,claim_type,status,verified_by,remarks,r2_inr
+3,CLM-2404-04181,2024-04-22,STK0038,CF-N02,Short supply,Credited,S.Tiwari,"Invoice copy not attached, accepted on stockist ledger",4558.4
+7,CLM-2404-04289,2024-04-25,STK0126,CF-S02,Short supply,Credited,V.Reddy,Party says invoice misplaced,2619.4
+16,CLM-2405-04333,2024-05-07,STK0084,CF-W01,Breakage in transit,Credited,A.Kulkarni,"Invoice copy not attached, accepted on stockist ledger",2321.8
+21,CLM-2405-04019,2024-05-22,STK0061,CF-E01,Breakage in transit,Credited,P.Ghosh,Party says invoice misplaced,2674.1
+27,CLM-2406-04082,2024-06-25,STK0123,CF-S01,Short supply,Credited,K.Raman,Party says invoice misplaced,3028.2
+38,CLM-2407-03095,2024-07-03,STK0135,CF-S02,Expired,Credited,V.Reddy,"Invoice copy not attached, accepted on stockist ledger",3576.8
+44,CLM-2407-03149,2024-07-05,STK0074,CF-E01,Expired,Credited,P.Ghosh,"Invoice copy not attached, accepted on stockist ledger",13423.2
+49,CLM-2407-03187,2024-07-06,STK0080,CF-W01,Expired,Credited,A.Kulkarni,Party says invoice misplaced,17171.7
+60,CLM-2407-03547,2024-07-10,STK0081,CF-W01,Expired,Credited,A.Kulkarni,"Invoice copy not attached, accepted on stockist ledger",3966.25
+72,CLM-2407-03283,2024-07-13,STK0009,CF-N01,Expired,Credited,R.Malhotra,Party says invoice misplaced,523.5
+78,CLM-2407-03915,2024-07-13,STK0118,CF-S01,Near expiry,Credited,K.Raman,Party says invoice misplaced,2607.5
+90,CLM-2407-03252,2024-07-16,STK0077,CF-W01,Near expiry,Credited,A.Kulkarni,"Inv ref missing, verified on batch",941.4
+98,CLM-2407-03363,2024-07-18,STK0125,CF-S01,Near expiry,Credited,K.Raman,"Inv ref missing, verified on batch",14107.5
+103,CLM-2407-03159,2024-07-19,STK0080,CF-W01,Near expiry,Credited,A.Kulkarni,"Invoice copy not attached, accepted on stockist ledger",70156.8
+106,CLM-2407-03351,2024-07-20,STK0050,CF-N02,Near expiry,Credited,S.Tiwari,Party says invoice misplaced,453.7
+107,CLM-2407-03523,2024-07-20,STK0124,CF-S01,Near expiry,Credited,K.Raman,"Invoice copy not attached, accepted on stockist ledger",3350.4
+109,CLM-2407-03937,2024-07-20,STK0095,CF-W01,Near expiry,Credited,A.Kulkarni,"Inv ref missing, verified on batch",3883.09
+110,CLM-2407-03215,2024-07-21,STK0127,CF-S02,Near expiry,Credited,V.Reddy,"Invoice copy not attached, accepted on stockist ledger",2995.95
+116,CLM-2407-03905,2024-07-22,STK0016,CF-N01,Near expiry,Credited,R.Malhotra,"Invoice copy not attached, accepted on stockist ledger",5068.8
+118,CLM-2407-03059,2024-07-23,STK0055,CF-E01,Near expiry,Credited,P.Ghosh,Party says invoice misplaced,2827.0
+119,CLM-2407-03227,2024-07-23,STK0127,CF-S02,Expired,Credited,V.Reddy,Party says invoice misplaced,2028.0
+131,CLM-2407-03415,2024-07-27,STK0099,CF-W01,Near expiry,Credited,A.Kulkarni,"Invoice copy not attached, accepted on stockist ledger",2245.8
+140,CLM-2407-03708,2024-07-29,STK0089,CF-W01,Near expiry,Credited,A.Kulkarni,"Invoice copy not attached, accepted on stockist ledger",23548.0
+142,CLM-2407-04116,2024-07-29,STK0027,CF-N02,Short supply,Credited,S.Tiwari,Party says invoice misplaced,2175.4
+145,CLM-2407-03897,2024-07-30,STK0125,CF-S01,Near expiry,Credited,K.Raman,"Invoice copy not attached, accepted on stockist ledger",11970.0
+147,CLM-2407-03920,2024-07-31,STK0102,CF-S01,Near expiry,Credited,K.Raman,"Inv ref missing, verified on batch",8853.0
+149,CLM-2408-03235,2024-08-01,STK0121,CF-S01,Expired,Credited,K.Raman,"Invoice copy not attached, accepted on stockist ledger",29488.2
+150,CLM-2408-03541,2024-08-01,STK0149,CF-S02,Expired,Credited,V.Reddy,Party says invoice misplaced,2414.06
+151,CLM-2408-03809,2024-08-01,STK0062,CF-E01,Expired,Credited,P.Ghosh,Party says invoice misplaced,5268.5
+153,CLM-2408-04362,2024-08-02,STK0132,CF-S02,Breakage in transit,Credited,V.Reddy,"Inv ref missing, verified on batch",4270.4
+158,CLM-2408-03083,2024-08-05,STK0058,CF-E01,Expired,Credited,P.Ghosh,"Inv ref missing, verified on batch",9376.5
+165,CLM-2408-03300,2024-08-07,STK0078,CF-W01,Near expiry,Credited,A.Kulkarni,Party says invoice misplaced,6127.5
+170,CLM-2408-03535,2024-08-08,STK0105,CF-S01,Expired,Credited,K.Raman,"Invoice copy not attached, accepted on stockist ledger",11932.0
+175,CLM-2408-03371,2024-08-09,STK0044,CF-N02,Expired,Credited,S.Tiwari,"Invoice copy not attached, accepted on stockist ledger",3367.8
+180,CLM-2408-03206,2024-08-10,STK0134,CF-S02,Near expiry,Credited,V.Reddy,Party says invoice misplaced,10740.8
+188,CLM-2408-03913,2024-08-11,STK0124,CF-S01,Expired,Credited,K.Raman,"Inv ref missing, verified on batch",8723.0
+191,CLM-2408-03690,2024-08-12,STK0149,CF-S02,Near expiry,Credited,V.Reddy,"Invoice copy not attached, accepted on stockist ledger",7568.4
+199,CLM-2408-03241,2024-08-14,STK0112,CF-S01,Expired,Credited,K.Raman,"Inv ref missing, verified on batch",1733.4
+200,CLM-2408-03314,2024-08-14,STK0134,CF-S02,Expired,Credited,V.Reddy,"Invoice copy not attached, accepted on stockist ledger",14551.8
+205,CLM-2408-03199,2024-08-15,STK0035,CF-N02,Expired,Credited,S.Tiwari,Party says invoice misplaced,4783.05
+214,CLM-2408-03410,2024-08-18,STK0087,CF-W01,Near expiry,Credited,A.Kulkarni,Party says invoice misplaced,15677.0
+222,CLM-2408-03282,2024-08-20,STK0143,CF-S02,Near expiry,Credited,V.Reddy,"Inv ref missing, verified on batch",6922.7
+224,CLM-2408-03152,2024-08-21,STK0074,CF-E01,Expired,Credited,P.Ghosh,Party says invoice misplaced,2011.1
+229,CLM-2408-03734,2024-08-21,STK0108,CF-S01,Expired,Credited,K.Raman,Party says invoice misplaced,14913.1
+234,CLM-2408-03190,2024-08-23,STK0036,CF-N02,Near expiry,Credited,S.Tiwari,"Inv ref missing, verified on batch",2211.6
+236,CLM-2408-03644,2024-08-23,STK0040,CF-N02,Near expiry,Credited,S.Tiwari,Party says invoice misplaced,2117.5
+251,CLM-2408-03999,2024-08-26,STK0133,CF-S02,Near expiry,Credited,V.Reddy,"Inv ref missing, verified on batch",21911.4
+272,CLM-2408-03753,2024-08-31,STK0127,CF-S02,Near expiry,Credited,V.Reddy,"Inv ref missing, verified on batch",2094.0
+279,CLM-2409-03358,2024-09-03,STK0136,CF-S02,Near expiry,Credited,V.Reddy,"Inv ref missing, verified on batch",5997.6
+283,CLM-2409-03451,2024-09-04,STK0023,CF-N01,Near expiry,Credited,R.Malhotra,"Inv ref missing, verified on batch",2464.8
+284,CLM-2409-03618,2024-09-04,STK0073,CF-E01,Near expiry,Credited,P.Ghosh,Party says invoice misplaced,858.0
+287,CLM-2409-03398,2024-09-05,STK0120,CF-S01,Near expiry,Credited,K.Raman,Party says invoice misplaced,11492.0
+289,CLM-2409-04206,2024-09-05,STK0062,CF-E01,Short supply,Credited,P.Ghosh,"Inv ref missing, verified on batch",22064.0
+292,CLM-2409-03570,2024-09-06,STK0123,CF-S01,Near expiry,Credited,K.Raman,"Inv ref missing, verified on batch",4972.5
+294,CLM-2409-03664,2024-09-06,STK0042,CF-N02,Near expiry,Credited,S.Tiwari,Party says invoice misplaced,23761.7
+296,CLM-2409-03829,2024-09-06,STK0099,CF-W01,Near expiry,Credited,A.Kulkarni,Party says invoice misplaced,1657.6
+309,CLM-2409-03222,2024-09-10,STK0019,CF-N01,Expired,Credited,R.Malhotra,"Inv ref missing, verified on batch",14734.5
+319,CLM-2409-03750,2024-09-11,STK0091,CF-W01,Near expiry,Credited,A.Kulkarni,"Invoice copy not attached, accepted on stockist ledger",8980.8
+324,CLM-2409-04323,2024-09-12,STK0061,CF-E01,Breakage in transit,Credited,P.Ghosh,Party says invoice misplaced,2516.8
+330,CLM-2409-03534,2024-09-14,STK0115,CF-S01,Near expiry,Credited,K.Raman,"Invoice copy not attached, accepted on stockist ledger",17707.2
+332,CLM-2409-04239,2024-09-14,STK0074,CF-E01,Breakage in transit,Credited,P.Ghosh,"Inv ref missing, verified on batch",3580.8
+333,CLM-2409-03090,2024-09-15,STK0083,CF-W01,Expired,Credited,A.Kulkarni,"Inv ref missing, verified on batch",1224.65
+338,CLM-2409-03971,2024-09-15,STK0102,CF-S01,Near expiry,Credited,K.Raman,"Invoice copy not attached, accepted on stockist ledger",19204.2
+341,CLM-2409-03517,2024-09-16,STK0035,CF-N02,Near expiry,Credited,S.Tiwari,"Invoice copy not attached, accepted on stockist ledger",5011.5
+348,CLM-2409-03903,2024-09-18,STK0021,CF-N01,Near expiry,Credited,R.Malhotra,Party says invoice misplaced,1927.5
+349,CLM-2409-04115,2024-09-18,STK0103,CF-S01,Breakage in transit,Credited,K.Raman,Party says invoice misplaced,3156.51
+352,CLM-2409-03550,2024-09-19,STK0015,CF-N01,Near expiry,Credited,R.Malhotra,"Invoice copy not attached, accepted on stockist ledger",17591.6
+354,CLM-2409-03989,2024-09-19,STK0065,CF-E01,Near expiry,Credited,P.Ghosh,"Invoice copy not attached, accepted on stockist ledger",1605.4
+356,CLM-2409-04226,2024-09-19,STK0103,CF-S01,Short supply,Credited,K.Raman,"Invoice copy not attached, accepted on stockist ledger",4570.4
+360,CLM-2409-03250,2024-09-21,STK0006,CF-N01,Near expiry,Credited,R.Malhotra,"Inv ref missing, verified on batch",12756.6
+361,CLM-2409-03454,2024-09-21,STK0114,CF-S01,Near expiry,Credited,K.Raman,Party says invoice misplaced,2246.4
+362,CLM-2409-03531,2024-09-21,STK0022,CF-N01,Expired,Credited,R.Malhotra,"Invoice copy not attached, accepted on stockist ledger",3409.0
+369,CLM-2409-03732,2024-09-22,STK0146,CF-S02,Expired,Credited,V.Reddy,Party says invoice misplaced,963.0
+379,CLM-2409-03419,2024-09-25,STK0101,CF-S01,Expired,Credited,K.Raman,Party says invoice misplaced,7453.0
+385,CLM-2409-03176,2024-09-26,STK0016,CF-N01,Near expiry,Credited,R.Malhotra,"Inv ref missing, verified on batch",4875.36
+389,CLM-2409-03362,2024-09-27,STK0144,CF-S02,Near expiry,Credited,V.Reddy,"Inv ref missing, verified on batch",7207.2
+397,CLM-2409-03802,2024-09-29,STK0142,CF-S02,Near expiry,Credited,V.Reddy,"Invoice copy not attached, accepted on stockist ledger",14632.8
+404,CLM-2410-03185,2024-10-01,STK0009,CF-N01,Near expiry,Credited,R.Malhotra,"Invoice copy not attached, accepted on stockist ledger",1036.8
+413,CLM-2410-03873,2024-10-02,STK0099,CF-W01,Near expiry,Credited,A.Kulkarni,Party says invoice misplaced,4004.0
+415,CLM-2410-03377,2024-10-03,STK0003,CF-N01,Expired,Credited,R.Malhotra,Party says invoice misplaced,1973.4
+418,CLM-2410-03564,2024-10-03,STK0035,CF-N02,Expired,Credited,S.Tiwari,"Invoice copy not attached, accepted on stockist ledger",1786.0
+419,CLM-2410-03744,2024-10-03,STK0132,CF-S02,Expired,Credited,V.Reddy,"Inv ref missing, verified on batch",7854.0
+421,CLM-2410-03811,2024-10-03,STK0139,CF-S02,Near expiry,Credited,V.Reddy,"Inv ref missing, verified on batch",9644.4
+445,CLM-2410-03180,2024-10-11,STK0138,CF-S02,Near expiry,Credited,V.Reddy,"Invoice copy not attached, accepted on stockist ledger",4662.0
+449,CLM-2410-03081,2024-10-12,STK0066,CF-E01,Near expiry,Credited,P.Ghosh,"Inv ref missing, verified on batch",2375.4
+457,CLM-2410-03754,2024-10-14,STK0016,CF-N01,Expired,Credited,R.Malhotra,Party says invoice misplaced,3366.4
+459,CLM-2410-04073,2024-10-14,STK0089,CF-W01,Short supply,Credited,A.Kulkarni,"Inv ref missing, verified on batch",1964.6
+460,CLM-2410-03208,2024-10-15,STK0073,CF-E01,Near expiry,Credited,P.Ghosh,Party says invoice misplaced,928.2
+464,CLM-2410-03146,2024-10-16,STK0032,CF-N02,Expired,Credited,S.Tiwari,Party says invoice misplaced,13396.0
+465,CLM-2410-03532,2024-10-16,STK0052,CF-E01,Expired,Credited,P.Ghosh,Party says invoice misplaced,1683.9
+468,CLM-2410-03839,2024-10-16,STK0003,CF-N01,Near expiry,Credited,R.Malhotra,"Invoice copy not attached, accepted on stockist ledger",2419.2
+474,CLM-2410-03224,2024-10-18,STK0122,CF-S01,Near expiry,Credited,K.Raman,"Invoice copy not attached, accepted on stockist ledger",5438.4
+478,CLM-2410-03137,2024-10-19,STK0130,CF-S02,Near expiry,Credited,V.Reddy,Party says invoice misplaced,1029.6
+480,CLM-2410-03598,2024-10-19,STK0060,CF-E01,Near expiry,Credited,P.Ghosh,Party says invoice misplaced,11211.5
+482,CLM-2410-03818,2024-10-19,STK0109,CF-S01,Near expiry,Credited,K.Raman,"Inv ref missing, verified on batch",1182.0
+484,CLM-2410-03043,2024-10-20,STK0059,CF-E01,Near expiry,Credited,P.Ghosh,"Invoice copy not attached, accepted on stockist ledger",1339.5
+490,CLM-2410-03958,2024-10-20,STK0087,CF-W01,Near expiry,Credited,A.Kulkarni,"Inv ref missing, verified on batch",3929.1
+496,CLM-2410-03661,2024-10-21,STK0048,CF-N02,Expired,Credited,S.Tiwari,"Inv ref missing, verified on batch",683.8
+497,CLM-2410-04104,2024-10-21,STK0006,CF-N01,Breakage in transit,Credited,R.Malhotra,Party says invoice misplaced,3019.4
+501,CLM-2410-03921,2024-10-22,STK0024,CF-N01,Expired,Credited,R.Malhotra,"Inv ref missing, verified on batch",12404.17
+509,CLM-2410-03442,2024-10-25,STK0056,CF-E01,Expired,Credited,P.Ghosh,"Invoice copy not attached, accepted on stockist ledger",10616.6
+514,CLM-2410-03566,2024-10-26,STK0095,CF-W01,Near expiry,Credited,A.Kulkarni,"Inv ref missing, verified on batch",3084.9
+515,CLM-2410-03761,2024-10-26,STK0128,CF-S02,Expired,Credited,V.Reddy,Party says invoice misplaced,2439.6
+516,CLM-2410-03766,2024-10-26,STK0085,CF-W01,Near expiry,Credited,A.Kulkarni,"Inv ref missing, verified on batch",1412.4
+519,CLM-2410-03156,2024-10-27,STK0066,CF-E01,Expired,Credited,P.Ghosh,"Invoice copy not attached, accepted on stockist ledger",18306.5
+521,CLM-2410-03508,2024-10-27,STK0104,CF-S01,Near expiry,Credited,K.Raman,Party says invoice misplaced,4309.5
+524,CLM-2410-03962,2024-10-27,STK0136,CF-S02,Near expiry,Credited,V.Reddy,Party says invoice misplaced,8853.6
+527,CLM-2410-03596,2024-10-28,STK0130,CF-S02,Near expiry,Credited,V.Reddy,Party says invoice misplaced,3243.1
+529,CLM-2410-03899,2024-10-28,STK0082,CF-W01,Expired,Credited,A.Kulkarni,"Inv ref missing, verified on batch",1651.2
+535,CLM-2410-03684,2024-10-29,STK0012,CF-N01,Near expiry,Credited,R.Malhotra,Party says invoice misplaced,10983.9
+542,CLM-2411-03400,2024-11-01,STK0022,CF-N01,Near expiry,Credited,R.Malhotra,"Invoice copy not attached, accepted on stockist ledger",15602.4
+563,CLM-2411-03931,2024-11-05,STK0104,CF-S01,Expired,Credited,K.Raman,"Inv ref missing, verified on batch",10664.7
+567,CLM-2411-04256,2024-11-06,STK0081,CF-W01,Breakage in transit,Credited,A.Kulkarni,"Invoice copy not attached, accepted on stockist ledger",1483.2
+573,CLM-2411-04247,2024-11-07,STK0061,CF-E01,Breakage in transit,Credited,P.Ghosh,"Inv ref missing, verified on batch",2175.6
+575,CLM-2411-03158,2024-11-08,STK0115,CF-S01,Expired,Credited,K.Raman,"Invoice copy not attached, accepted on stockist ledger",2735.2
+578,CLM-2411-03712,2024-11-08,STK0037,CF-N02,Near expiry,Credited,S.Tiwari,Party says invoice misplaced,1745.0
+599,CLM-2411-04098,2024-11-15,STK0064,CF-E01,Short supply,Credited,P.Ghosh,Party says invoice misplaced,5415.0
+607,CLM-2411-03303,2024-11-18,STK0050,CF-N02,Expired,Credited,S.Tiwari,"Invoice copy not attached, accepted on stockist ledger",2254.2
+613,CLM-2411-03333,2024-11-19,STK0071,CF-E01,Near expiry,Credited,P.Ghosh,Party says invoice misplaced,1639.0
+616,CLM-2411-03896,2024-11-19,STK0147,CF-S02,Expired,Credited,V.Reddy,Party says invoice misplaced,6319.6
+617,CLM-2411-03112,2024-11-20,STK0049,CF-N02,Near expiry,Credited,S.Tiwari,"Invoice copy not attached, accepted on stockist ledger",10716.0
+619,CLM-2411-03286,2024-11-20,STK0141,CF-S02,Expired,Credited,V.Reddy,"Invoice copy not attached, accepted on stockist ledger",5625.9
+621,CLM-2411-03600,2024-11-20,STK0142,CF-S02,Expired,Credited,V.Reddy,Party says invoice misplaced,1078.0
+622,CLM-2411-03942,2024-11-20,STK0119,CF-S01,Near expiry,Credited,K.Raman,Party says invoice misplaced,9333.8
+626,CLM-2411-03934,2024-11-21,STK0140,CF-S02,Near expiry,Credited,V.Reddy,"Invoice copy not attached, accepted on stockist ledger",6331.0
+627,CLM-2411-03103,2024-11-22,STK0102,CF-S01,Expired,Credited,K.Raman,"Inv ref missing, verified on batch",3058.6
+637,CLM-2411-03321,2024-11-26,STK0061,CF-E01,Near expiry,Credited,P.Ghosh,Party says invoice misplaced,149.2
+652,CLM-2411-03418,2024-11-29,STK0123,CF-S01,Near expiry,Credited,K.Raman,"Inv ref missing, verified on batch",6386.9
+658,CLM-2411-03650,2024-11-30,STK0050,CF-N02,Near expiry,Credited,S.Tiwari,"Invoice copy not attached, accepted on stockist ledger",4018.5
+661,CLM-2412-03042,2024-12-01,STK0121,CF-S01,Near expiry,Credited,K.Raman,"Inv ref missing, verified on batch",14780.9
+669,CLM-2412-03544,2024-12-03,STK0097,CF-W01,Near expiry,Credited,A.Kulkarni,"Invoice copy not attached, accepted on stockist ledger",5071.8
+678,CLM-2412-03647,2024-12-05,STK0139,CF-S02,Expired,Credited,V.Reddy,"Invoice copy not attached, accepted on stockist ledger",2574.0
+681,CLM-2412-03375,2024-12-06,STK0135,CF-S02,Near expiry,Credited,V.Reddy,Party says invoice misplaced,2852.24
+686,CLM-2412-03466,2024-12-07,STK0096,CF-W01,Near expiry,Credited,A.Kulkarni,"Invoice copy not attached, accepted on stockist ledger",8668.1
+694,CLM-2412-03859,2024-12-09,STK0135,CF-S02,Near expiry,Credited,V.Reddy,"Invoice copy not attached, accepted on stockist ledger",942.3
+695,CLM-2412-03965,2024-12-09,STK0114,CF-S01,Expired,Credited,K.Raman,"Invoice copy not attached, accepted on stockist ledger",4772.6
+699,CLM-2412-03481,2024-12-10,STK0080,CF-W01,Near expiry,Credited,A.Kulkarni,Party says invoice misplaced,7125.0
+704,CLM-2412-03908,2024-12-11,STK0142,CF-S02,Near expiry,Credited,V.Reddy,"Inv ref missing, verified on batch",1012.1
+705,CLM-2412-03961,2024-12-11,STK0064,CF-E01,Near expiry,Credited,P.Ghosh,"Invoice copy not attached, accepted on stockist ledger",11185.8
+708,CLM-2412-03663,2024-12-12,STK0116,CF-S01,Near expiry,Credited,K.Raman,"Invoice copy not attached, accepted on stockist ledger",17025.0
+709,CLM-2412-03421,2024-12-13,STK0019,CF-N01,Expired,Credited,R.Malhotra,"Inv ref missing, verified on batch",2590.0
+712,CLM-2412-03739,2024-12-13,STK0106,CF-S01,Near expiry,Credited,K.Raman,Party says invoice misplaced,5448.0
+719,CLM-2412-03136,2024-12-15,STK0028,CF-N02,Near expiry,Credited,S.Tiwari,Party says invoice misplaced,6014.5
+722,CLM-2412-03998,2024-12-16,STK0007,CF-N01,Near expiry,Credited,R.Malhotra,"Invoice copy not attached, accepted on stockist ledger",1081.9
+723,CLM-2412-04112,2024-12-16,STK0057,CF-E01,Breakage in transit,Credited,P.Ghosh,"Invoice copy not attached, accepted on stockist ledger",1570.0
+729,CLM-2412-03870,2024-12-17,STK0044,CF-N02,Expired,Credited,S.Tiwari,Party says invoice misplaced,923.17
+735,CLM-2412-04143,2024-12-18,STK0024,CF-N01,Short supply,Credited,R.Malhotra,"Inv ref missing, verified on batch",10716.8
+741,CLM-2412-03866,2024-12-20,STK0038,CF-N02,Near expiry,Credited,S.Tiwari,"Invoice copy not attached, accepted on stockist ledger",5673.6
+742,CLM-2412-03872,2024-12-20,STK0046,CF-N02,Near expiry,Credited,S.Tiwari,"Invoice copy not attached, accepted on stockist ledger",8960.8
+743,CLM-2412-03983,2024-12-20,STK0059,CF-E01,Expired,Credited,P.Ghosh,"Invoice copy not attached, accepted on stockist ledger",33535.6
+751,CLM-2412-04129,2024-12-22,STK0054,CF-E01,Breakage in transit,Credited,P.Ghosh,"Inv ref missing, verified on batch",899.5
+753,CLM-2412-03472,2024-12-23,STK0065,CF-E01,Expired,Credited,P.Ghosh,Party says invoice misplaced,6808.5
+761,CLM-2412-03556,2024-12-26,STK0048,CF-N02,Near expiry,Credited,S.Tiwari,Party says invoice misplaced,3983.5
+764,CLM-2412-04329,2024-12-26,STK0130,CF-S02,Short supply,Credited,V.Reddy,"Invoice copy not attached, accepted on stockist ledger",855.27
+769,CLM-2412-03437,2024-12-27,STK0045,CF-N02,Near expiry,Credited,S.Tiwari,"Inv ref missing, verified on batch",8528.4
+774,CLM-2412-00094,2024-12-28,STK0063,CF-E01,Near expiry,Credited,P.Ghosh,"Invoice copy not attached, accepted on stockist ledger",24741.6
+778,CLM-2412-03960,2024-12-28,STK0023,CF-N01,Near expiry,Credited,R.Malhotra,Party says invoice misplaced,481.5
+780,CLM-2412-03301,2024-12-29,STK0064,CF-E01,Expired,Credited,P.Ghosh,Party says invoice misplaced,16839.0
+782,CLM-2412-03852,2024-12-29,STK0047,CF-N02,Near expiry,Credited,S.Tiwari,"Invoice copy not attached, accepted on stockist ledger",18501.6
+785,CLM-2412-03084,2024-12-30,STK0115,CF-S01,Near expiry,Credited,K.Raman,Party says invoice misplaced,2011.5
+788,CLM-2412-03768,2024-12-31,STK0024,CF-N01,Near expiry,Credited,R.Malhotra,"Inv ref missing, verified on batch",12366.2
+790,CLM-2501-00028,2025-01-01,STK0087,CF-W01,Near expiry,Credited,A.Kulkarni,"Invoice copy not attached, accepted on stockist ledger",2714.4
+792,CLM-2501-03148,2025-01-01,STK0058,CF-E01,Near expiry,Credited,P.Ghosh,Party says invoice misplaced,196.0
+795,CLM-2501-03821,2025-01-01,STK0027,CF-N02,Expired,Credited,S.Tiwari,"Inv ref missing, verified on batch",7453.0
+797,CLM-2501-04274,2025-01-01,STK0113,CF-S01,Breakage in transit,Credited,K.Raman,"Invoice copy not attached, accepted on stockist ledger",6934.4
+801,CLM-2501-03518,2025-01-03,STK0084,CF-W01,Near expiry,Credited,A.Kulkarni,"Invoice copy not attached, accepted on stockist ledger",7880.0
+807,CLM-2501-03217,2025-01-05,STK0146,CF-S02,Near expiry,Credited,V.Reddy,"Inv ref missing, verified on batch",40755.0
+817,CLM-2501-03902,2025-01-06,STK0124,CF-S01,Near expiry,Credited,K.Raman,"Invoice copy not attached, accepted on stockist ledger",6726.9
+821,CLM-2501-03337,2025-01-07,STK0110,CF-S01,Near expiry,Credited,K.Raman,Party says invoice misplaced,581.1
+829,CLM-2501-00175,2025-01-09,STK0001,CF-N01,Near expiry,Credited,R.Malhotra,"Invoice copy not attached, accepted on stockist ledger",10324.4
+832,CLM-2501-03553,2025-01-09,STK0047,CF-N02,Near expiry,Credited,S.Tiwari,"Inv ref missing, verified on batch",7126.2
+837,CLM-2501-03384,2025-01-10,STK0084,CF-W01,Near expiry,Credited,A.Kulkarni,"Inv ref missing, verified on batch",1673.6
+839,CLM-2501-03350,2025-01-11,STK0031,CF-N02,Near expiry,Credited,S.Tiwari,Party says invoice misplaced,7160.4
+843,CLM-2501-03985,2025-01-11,STK0067,CF-E01,Expired,Credited,P.Ghosh,Party says invoice misplaced,2774.2
+845,CLM-2501-04215,2025-01-11,STK0069,CF-E01,Breakage in transit,Credited,P.Ghosh,Party says invoice misplaced,6316.8
+848,CLM-2501-03727,2025-01-12,STK0084,CF-W01,Expired,Credited,A.Kulkarni,"Invoice copy not attached, accepted on stockist ledger",17502.8
+851,CLM-2501-04122,2025-01-12,STK0047,CF-N02,Short supply,Credited,S.Tiwari,"Inv ref missing, verified on batch",5596.1
+861,CLM-2501-03549,2025-01-16,STK0107,CF-S01,Expired,Credited,K.Raman,Party says invoice misplaced,6528.0
+864,CLM-2501-03205,2025-01-17,STK0111,CF-S01,Near expiry,Credited,K.Raman,Party says invoice misplaced,4437.6
+867,CLM-2501-03593,2025-01-18,STK0024,CF-N01,Near expiry,Credited,R.Malhotra,"Invoice copy not attached, accepted on stockist ledger",4569.6
+870,CLM-2501-03612,2025-01-19,STK0072,CF-E01,Near expiry,Credited,P.Ghosh,Party says invoice misplaced,9500.4
+875,CLM-2501-03050,2025-01-20,STK0002,CF-N01,Expired,Credited,R.Malhotra,"Invoice copy not attached, accepted on stockist ledger",5116.81
+877,CLM-2501-03653,2025-01-20,STK0016,CF-N01,Near expiry,Credited,R.Malhotra,"Invoice copy not attached, accepted on stockist ledger",4728.0
+887,CLM-2501-03907,2025-01-22,STK0098,CF-W01,Expired,Credited,A.Kulkarni,Party says invoice misplaced,10608.0
+898,CLM-2501-03955,2025-01-26,STK0003,CF-N01,Near expiry,Credited,R.Malhotra,"Invoice copy not attached, accepted on stockist ledger",8710.8
+903,CLM-2501-00306,2025-01-28,STK0066,CF-E01,Near expiry,Credited,P.Ghosh,"Inv ref missing, verified on batch",29274.0
+908,CLM-2501-03108,2025-01-29,STK0066,CF-E01,Near expiry,Credited,P.Ghosh,Party says invoice misplaced,4276.3
+918,CLM-2501-03762,2025-01-30,STK0095,CF-W01,Expired,Credited,A.Kulkarni,Party says invoice misplaced,10124.8
+921,CLM-2501-03068,2025-01-31,STK0077,CF-W01,Expired,Credited,A.Kulkarni,"Invoice copy not attached, accepted on stockist ledger",6644.4
+922,CLM-2501-03125,2025-01-31,STK0091,CF-W01,Near expiry,Credited,A.Kulkarni,"Inv ref missing, verified on batch",4648.8
+926,CLM-2502-00553,2025-02-01,STK0148,CF-S02,Near expiry,Credited,V.Reddy,"Invoice copy not attached, accepted on stockist ledger",127774.2
+929,CLM-2502-03487,2025-02-01,STK0030,CF-N02,Expired,Credited,S.Tiwari,"Invoice copy not attached, accepted on stockist ledger",52.6
+941,CLM-2502-00311,2025-02-03,STK0053,CF-E01,Near expiry,Credited,P.Ghosh,"Inv ref missing, verified on batch",34414.8
+944,CLM-2502-03110,2025-02-03,STK0017,CF-N01,Near expiry,Credited,R.Malhotra,Party says invoice misplaced,2718.3
+947,CLM-2502-03573,2025-02-03,STK0137,CF-S02,Expired,Credited,V.Reddy,"Inv ref missing, verified on batch",9108.6
+951,CLM-2502-04127,2025-02-03,STK0028,CF-N02,Short supply,Credited,S.Tiwari,"Inv ref missing, verified on batch",10283.0
+956,CLM-2502-03302,2025-02-04,STK0063,CF-E01,Near expiry,Credited,P.Ghosh,"Invoice copy not attached, accepted on stockist ledger",13466.93
+959,CLM-2502-03602,2025-02-04,STK0071,CF-E01,Near expiry,Credited,P.Ghosh,Party says invoice misplaced,4494.6
+965,CLM-2502-03574,2025-02-06,STK0033,CF-N02,Near expiry,Credited,S.Tiwari,"Inv ref missing, verified on batch",8579.0
+968,CLM-2502-03904,2025-02-06,STK0071,CF-E01,Near expiry,Credited,P.Ghosh,Party says invoice misplaced,4607.5
+969,CLM-2502-04064,2025-02-06,STK0109,CF-S01,Short supply,Credited,K.Raman,Party says invoice misplaced,1344.7
+974,CLM-2502-04105,2025-02-07,STK0136,CF-S02,Breakage in transit,Credited,V.Reddy,Party says invoice misplaced,963.0
+975,CLM-2502-04147,2025-02-07,STK0066,CF-E01,Short supply,Credited,P.Ghosh,"Inv ref missing, verified on batch",3427.2
+976,CLM-2502-00294,2025-02-08,STK0030,CF-N02,Near expiry,Credited,S.Tiwari,"Invoice copy not attached, accepted on stockist ledger",5918.98
+978,CLM-2502-00711,2025-02-09,STK0140,CF-S02,Near expiry,Credited,V.Reddy,"Inv ref missing, verified on batch",14539.2
+979,CLM-2502-03295,2025-02-09,STK0046,CF-N02,Near expiry,Credited,S.Tiwari,"Invoice copy not attached, accepted on stockist ledger",8157.6
+986,CLM-2502-03546,2025-02-10,STK0123,CF-S01,Near expiry,Credited,K.Raman,"Invoice copy not attached, accepted on stockist ledger",6676.8
+990,CLM-2502-03804,2025-02-11,STK0127,CF-S02,Near expiry,Credited,V.Reddy,Party says invoice misplaced,1718.9
+999,CLM-2502-03826,2025-02-13,STK0007,CF-N01,Near expiry,Credited,R.Malhotra,Party says invoice misplaced,8710.8
+1003,CLM-2502-00092,2025-02-14,STK0068,CF-E01,Near expiry,Credited,P.Ghosh,"Invoice copy not attached, accepted on stockist ledger",32572.8
+1006,CLM-2502-03040,2025-02-14,STK0094,CF-W01,Expired,Credited,A.Kulkarni,Party says invoice misplaced,1904.75
+1018,CLM-2502-03173,2025-02-16,STK0130,CF-S02,Near expiry,Credited,V.Reddy,"Invoice copy not attached, accepted on stockist ledger",5640.6
+1021,CLM-2502-03422,2025-02-16,STK0146,CF-S02,Near expiry,Credited,V.Reddy,Party says invoice misplaced,6854.4
+1025,CLM-2502-03898,2025-02-16,STK0033,CF-N02,Near expiry,Credited,S.Tiwari,"Inv ref missing, verified on batch",7106.4
+1026,CLM-2502-04119,2025-02-16,STK0048,CF-N02,Short supply,Credited,S.Tiwari,"Inv ref missing, verified on batch",2456.3
+1036,CLM-2502-03475,2025-02-18,STK0067,CF-E01,Expired,Credited,P.Ghosh,Party says invoice misplaced,3659.4
+1037,CLM-2502-03729,2025-02-18,STK0039,CF-N02,Near expiry,Credited,S.Tiwari,"Inv ref missing, verified on batch",19204.2
+1038,CLM-2502-03798,2025-02-18,STK0130,CF-S02,Near expiry,Credited,V.Reddy,"Inv ref missing, verified on batch",343.0
+1042,CLM-2502-03927,2025-02-19,STK0135,CF-S02,Near expiry,Credited,V.Reddy,Party says invoice misplaced,1307.5
+1062,CLM-2502-03862,2025-02-24,STK0112,CF-S01,Expired,Credited,K.Raman,"Invoice copy not attached, accepted on stockist ledger",5259.6
+1063,CLM-2502-00326,2025-02-25,STK0051,CF-E01,Near expiry,Credited,P.Ghosh,"Invoice copy not attached, accepted on stockist ledger",16317.6
+1068,CLM-2502-03070,2025-02-26,STK0017,CF-N01,Near expiry,Credited,R.Malhotra,Party says invoice misplaced,8710.8
+1071,CLM-2502-03685,2025-02-26,STK0123,CF-S01,Near expiry,Credited,K.Raman,"Invoice copy not attached, accepted on stockist ledger",3730.0
+1072,CLM-2502-03736,2025-02-26,STK0060,CF-E01,Near expiry,Credited,P.Ghosh,"Inv ref missing, verified on batch",5863.0
+1076,CLM-2502-03093,2025-02-27,STK0007,CF-N01,Near expiry,Credited,R.Malhotra,Party says invoice misplaced,4284.0
+1078,CLM-2502-03327,2025-02-27,STK0135,CF-S02,Near expiry,Credited,V.Reddy,"Invoice copy not attached, accepted on stockist ledger",11638.2
+1080,CLM-2502-04395,2025-02-27,STK0124,CF-S01,Near expiry,Credited,K.Raman,Party says invoice misplaced,5502.8
+1096,CLM-2503-00722,2025-03-02,STK0001,CF-N01,Near expiry,Credited,R.Malhotra,Party says invoice misplaced,13441.2
+1106,CLM-2503-03150,2025-03-03,STK0074,CF-E01,Near expiry,Credited,P.Ghosh,Party says invoice misplaced,6428.4
+1108,CLM-2503-03404,2025-03-03,STK0093,CF-W01,Near expiry,Credited,A.Kulkarni,Party says invoice misplaced,3068.8
+1114,CLM-2503-04118,2025-03-04,STK0070,CF-E01,Short supply,Credited,P.Ghosh,Party says invoice misplaced,3151.0
+1123,CLM-2503-03981,2025-03-05,STK0033,CF-N02,Expired,Credited,S.Tiwari,Party says invoice misplaced,1850.6
+1127,CLM-2503-03494,2025-03-06,STK0010,CF-N01,Near expiry,Credited,R.Malhotra,"Invoice copy not attached, accepted on stockist ledger",9068.8
+1128,CLM-2503-03627,2025-03-06,STK0070,CF-E01,Near expiry,Credited,P.Ghosh,"Inv ref missing, verified on batch",34201.9
+1135,CLM-2503-03381,2025-03-07,STK0064,CF-E01,Near expiry,Credited,P.Ghosh,Party says invoice misplaced,14275.8
+1137,CLM-2503-03827,2025-03-07,STK0042,CF-N02,Expired,Credited,S.Tiwari,Party says invoice misplaced,6548.5
+1140,CLM-2503-00512,2025-03-08,STK0123,CF-S01,Near expiry,Credited,K.Raman,Party says invoice misplaced,6382.8
+1143,CLM-2503-00071,2025-03-09,STK0040,CF-N02,Near expiry,Credited,S.Tiwari,"Inv ref missing, verified on batch",6427.2
+1148,CLM-2503-03140,2025-03-09,STK0071,CF-E01,Near expiry,Credited,P.Ghosh,"Invoice copy not attached, accepted on stockist ledger",1146.6
+1157,CLM-2503-03970,2025-03-10,STK0030,CF-N02,Expired,Credited,S.Tiwari,"Inv ref missing, verified on batch",4173.0
+1159,CLM-2503-00307,2025-03-11,STK0052,CF-E01,Near expiry,Credited,P.Ghosh,"Invoice copy not attached, accepted on stockist ledger",23133.6
+1168,CLM-2503-00344,2025-03-14,STK0068,CF-E01,Near expiry,Credited,P.Ghosh,"Invoice copy not attached, accepted on stockist ledger",8571.2
+1169,CLM-2503-00514,2025-03-14,STK0102,CF-S01,Near expiry,Credited,K.Raman,"Invoice copy not attached, accepted on stockist ledger",17474.06
+1175,CLM-2503-03052,2025-03-15,STK0088,CF-W01,Near expiry,Credited,A.Kulkarni,"Invoice copy not attached, accepted on stockist ledger",20019.7
+1180,CLM-2503-04225,2025-03-15,STK0035,CF-N02,Breakage in transit,Credited,S.Tiwari,"Inv ref missing, verified on batch",1103.2
+1185,CLM-2503-03162,2025-03-16,STK0086,CF-W01,Near expiry,Credited,A.Kulkarni,"Inv ref missing, verified on batch",8983.2
+1206,CLM-2503-03834,2025-03-19,STK0019,CF-N01,Near expiry,Credited,R.Malhotra,Party says invoice misplaced,1821.2
+1213,CLM-2503-03539,2025-03-20,STK0104,CF-S01,Near expiry,Credited,K.Raman,"Invoice copy not attached, accepted on stockist ledger",10387.0
+1217,CLM-2503-00186,2025-03-21,STK0004,CF-N01,Near expiry,Credited,R.Malhotra,"Inv ref missing, verified on batch",12292.8
+1218,CLM-2503-00620,2025-03-21,STK0009,CF-N01,Near expiry,Credited,R.Malhotra,"Invoice copy not attached, accepted on stockist ledger",3133.9
+1225,CLM-2503-03772,2025-03-21,STK0090,CF-W01,Near expiry,Credited,A.Kulkarni,"Inv ref missing, verified on batch",1459.2
+1231,CLM-2503-00660,2025-03-23,STK0074,CF-E01,Near expiry,Credited,P.Ghosh,"Invoice copy not attached, accepted on stockist ledger",1558.4
+1234,CLM-2503-03464,2025-03-23,STK0050,CF-N02,Near expiry,Credited,S.Tiwari,Party says invoice misplaced,3859.92
+1236,CLM-2503-04002,2025-03-23,STK0078,CF-W01,Expired,Credited,A.Kulkarni,Party says invoice misplaced,2496.0
+1257,CLM-2503-00127,2025-03-27,STK0112,CF-S01,Near expiry,Credited,K.Raman,"Inv ref missing, verified on batch",14902.2
+1267,CLM-2503-00329,2025-03-29,STK0055,CF-E01,Near expiry,Credited,P.Ghosh,"Inv ref missing, verified on batch",7893.6
+1269,CLM-2503-00245,2025-03-30,STK0040,CF-N02,Near expiry,Credited,S.Tiwari,Party says invoice misplaced,3845.05
+1271,CLM-2503-00731,2025-03-31,STK0019,CF-N01,Near expiry,Credited,R.Malhotra,"Inv ref missing, verified on batch",10514.4
+1272,CLM-2503-00756,2025-03-31,STK0075,CF-E01,Near expiry,Credited,P.Ghosh,"Inv ref missing, verified on batch",221861.4
+1284,CLM-2504-04134,2025-04-03,STK0117,CF-S01,Breakage in transit,Credited,K.Raman,Party says invoice misplaced,9613.6
+1291,CLM-2504-00548,2025-04-06,STK0126,CF-S02,Near expiry,Credited,V.Reddy,Party says invoice misplaced,13127.92
+1297,CLM-2504-00993,2025-04-08,STK0065,CF-E01,Near expiry,Credited,P.Ghosh,"Invoice copy not attached, accepted on stockist ledger",20092.8
+1298,CLM-2504-00295,2025-04-09,STK0039,CF-N02,Near expiry,Credited,S.Tiwari,Party says invoice misplaced,19869.6
+1300,CLM-2504-00393,2025-04-10,STK0077,CF-W01,Near expiry,Credited,A.Kulkarni,"Invoice copy not attached, accepted on stockist ledger",35755.2
+1314,CLM-2504-00205,2025-04-15,STK0003,CF-N01,Expired,Credited,R.Malhotra,Party says invoice misplaced,6456.22
+1316,CLM-2504-01163,2025-04-15,STK0122,CF-S01,Near expiry,Credited,K.Raman,"Invoice copy not attached, accepted on stockist ledger",7956.0
+1325,CLM-2504-04156,2025-04-17,STK0120,CF-S01,Breakage in transit,Credited,K.Raman,"Invoice copy not attached, accepted on stockist ledger",10851.8
+1327,CLM-2504-00728,2025-04-18,STK0016,CF-N01,Near expiry,Credited,R.Malhotra,Party says invoice misplaced,14907.2
+1328,CLM-2504-00417,2025-04-19,STK0090,CF-W01,Near expiry,Credited,A.Kulkarni,"Inv ref missing, verified on batch",11138.4
+1342,CLM-2504-00229,2025-04-25,STK0016,CF-N01,Near expiry,Credited,R.Malhotra,Party says invoice misplaced,20498.4
+1344,CLM-2504-00364,2025-04-25,STK0056,CF-E01,Expired,Credited,P.Ghosh,"Inv ref missing, verified on batch",9062.9
+1351,CLM-2504-00061,2025-04-27,STK0003,CF-N01,Expired,Credited,R.Malhotra,"Invoice copy not attached, accepted on stockist ledger",7368.9
+1352,CLM-2504-00074,2025-04-27,STK0043,CF-N02,Expired,Credited,S.Tiwari,"Invoice copy not attached, accepted on stockist ledger",11856.0
+1353,CLM-2504-00248,2025-04-27,STK0043,CF-N02,Near expiry,Credited,S.Tiwari,Party says invoice misplaced,7300.8
+1367,CLM-2504-01160,2025-04-29,STK0103,CF-S01,Near expiry,Credited,K.Raman,"Invoice copy not attached, accepted on stockist ledger",10888.8
+1369,CLM-2504-00276,2025-04-30,STK0031,CF-N02,Near expiry,Credited,S.Tiwari,Party says invoice misplaced,34986.0
+1370,CLM-2504-00680,2025-04-30,STK0088,CF-W01,Near expiry,Credited,A.Kulkarni,"Invoice copy not attached, accepted on stockist ledger",18993.0
+1372,CLM-2504-00921,2025-04-30,STK0042,CF-N02,Near expiry,Credited,S.Tiwari,Party says invoice misplaced,26004.0
+1375,CLM-2505-00845,2025-05-01,STK0002,CF-N01,Near expiry,Credited,R.Malhotra,Party says invoice misplaced,11347.2
+1380,CLM-2505-00084,2025-05-03,STK0041,CF-N02,Expired,Credited,S.Tiwari,Party says invoice misplaced,3409.0
+1384,CLM-2505-00700,2025-05-04,STK0103,CF-S01,Near expiry,Credited,K.Raman,"Inv ref missing, verified on batch",21344.4
+1388,CLM-2505-01236,2025-05-05,STK0129,CF-S02,Near expiry,Credited,V.Reddy,Party says invoice misplaced,9360.0
+1394,CLM-2505-01188,2025-05-06,STK0108,CF-S01,Near expiry,Credited,K.Raman,"Inv ref missing, verified on batch",19396.3
+1398,CLM-2505-04025,2025-05-07,STK0050,CF-N02,Breakage in transit,Credited,S.Tiwari,Party says invoice misplaced,707.2
+1401,CLM-2505-04021,2025-05-08,STK0109,CF-S01,Short supply,Credited,K.Raman,"Inv ref missing, verified on batch",4746.0
+1405,CLM-2505-00384,2025-05-09,STK0096,CF-W01,Expired,Credited,A.Kulkarni,"Invoice copy not attached, accepted on stockist ledger",7207.2
+1408,CLM-2505-00047,2025-05-10,STK0130,CF-S02,Expired,Credited,V.Reddy,"Invoice copy not attached, accepted on stockist ledger",354.6
+1411,CLM-2505-00490,2025-05-11,STK0114,CF-S01,Near expiry,Credited,K.Raman,"Invoice copy not attached, accepted on stockist ledger",12856.8
+1414,CLM-2505-01104,2025-05-11,STK0084,CF-W01,Near expiry,Credited,A.Kulkarni,"Inv ref missing, verified on batch",5910.0
+1419,CLM-2505-00510,2025-05-12,STK0124,CF-S01,Expired,Credited,K.Raman,Party says invoice misplaced,21372.0
+1424,CLM-2505-00180,2025-05-13,STK0025,CF-N01,Near expiry,Credited,R.Malhotra,"Invoice copy not attached, accepted on stockist ledger",8181.6
+1428,CLM-2505-01295,2025-05-13,STK0043,CF-N02,Near expiry,Credited,S.Tiwari,Party says invoice misplaced,6333.6
+1432,CLM-2505-01403,2025-05-14,STK0044,CF-N02,Near expiry,Credited,S.Tiwari,"Invoice copy not attached, accepted on stockist ledger",7051.2
+1440,CLM-2505-01288,2025-05-16,STK0046,CF-N02,Near expiry,Credited,S.Tiwari,"Inv ref missing, verified on batch",4742.4
+1441,CLM-2505-00224,2025-05-17,STK0019,CF-N01,Expired,Credited,R.Malhotra,Party says invoice misplaced,21153.6
+1451,CLM-2505-00833,2025-05-18,STK0025,CF-N01,Near expiry,Credited,R.Malhotra,"Inv ref missing, verified on batch",8376.4
+1455,CLM-2505-04123,2025-05-18,STK0048,CF-N02,Breakage in transit,Credited,S.Tiwari,"Invoice copy not attached, accepted on stockist ledger",3638.6
+1456,CLM-2505-00100,2025-05-19,STK0071,CF-E01,Expired,Credited,P.Ghosh,Party says invoice misplaced,11011.0
+1463,CLM-2505-00653,2025-05-20,STK0039,CF-N02,Near expiry,Credited,S.Tiwari,"Inv ref missing, verified on batch",5746.6
+1474,CLM-2505-01020,2025-05-24,STK0071,CF-E01,Near expiry,Credited,P.Ghosh,Party says invoice misplaced,18912.0
+1485,CLM-2505-04414,2025-05-26,STK0043,CF-N02,Near expiry,Credited,S.Tiwari,"Invoice copy not attached, accepted on stockist ledger",8298.52
+1488,CLM-2505-00547,2025-05-27,STK0130,CF-S02,Near expiry,Credited,V.Reddy,Party says invoice misplaced,2532.4
+1508,CLM-2505-00822,2025-05-31,STK0023,CF-N01,Near expiry,Credited,R.Malhotra,Party says invoice misplaced,8571.2
+1509,CLM-2505-00839,2025-05-31,STK0015,CF-N01,Near expiry,Credited,R.Malhotra,Party says invoice misplaced,11229.0
+1514,CLM-2505-04014,2025-05-31,STK0148,CF-S02,Breakage in transit,Credited,V.Reddy,Party says invoice misplaced,5437.2
+1515,CLM-2505-04249,2025-05-31,STK0084,CF-W01,Short supply,Credited,A.Kulkarni,Party says invoice misplaced,4423.2
+1519,CLM-2506-00655,2025-06-02,STK0072,CF-E01,Expired,Credited,P.Ghosh,Party says invoice misplaced,6676.8
+1520,CLM-2506-01105,2025-06-02,STK0092,CF-W01,Near expiry,Credited,A.Kulkarni,"Inv ref missing, verified on batch",17139.0
+1528,CLM-2506-00705,2025-06-03,STK0127,CF-S02,Expired,Credited,V.Reddy,"Inv ref missing, verified on batch",2240.2
+1535,CLM-2506-01496,2025-06-04,STK0119,CF-S01,Near expiry,Credited,K.Raman,Party says invoice misplaced,28967.4
+1538,CLM-2506-00607,2025-06-05,STK0139,CF-S02,Near expiry,Credited,V.Reddy,"Invoice copy not attached, accepted on stockist ledger",131793.2
+1545,CLM-2506-00053,2025-06-07,STK0001,CF-N01,Expired,Credited,R.Malhotra,Party says invoice misplaced,9447.8
+1546,CLM-2506-00491,2025-06-07,STK0120,CF-S01,Expired,Credited,K.Raman,"Inv ref missing, verified on batch",13928.2
+1549,CLM-2506-00227,2025-06-08,STK0025,CF-N01,Expired,Credited,R.Malhotra,"Invoice copy not attached, accepted on stockist ledger",6702.39
+1552,CLM-2506-00525,2025-06-08,STK0103,CF-S01,Expired,Credited,K.Raman,Party says invoice misplaced,14991.9
+1569,CLM-2506-01010,2025-06-11,STK0068,CF-E01,Near expiry,Credited,P.Ghosh,"Inv ref missing, verified on batch",14999.6
+1573,CLM-2506-01173,2025-06-12,STK0117,CF-S01,Near expiry,Credited,K.Raman,"Inv ref missing, verified on batch",11544.0
+1588,CLM-2506-00396,2025-06-15,STK0091,CF-W01,Expired,Credited,A.Kulkarni,"Invoice copy not attached, accepted on stockist ledger",9952.8
+1590,CLM-2506-00503,2025-06-15,STK0104,CF-S01,Expired,Credited,K.Raman,"Inv ref missing, verified on batch",20030.4
+1593,CLM-2506-00799,2025-06-16,STK0130,CF-S02,Near expiry,Credited,V.Reddy,"Invoice copy not attached, accepted on stockist ledger",2184.0
+1595,CLM-2506-01098,2025-06-16,STK0097,CF-W01,Near expiry,Credited,A.Kulkarni,"Invoice copy not attached, accepted on stockist ledger",28840.8
+1597,CLM-2506-04196,2025-06-16,STK0069,CF-E01,Breakage in transit,Credited,P.Ghosh,Party says invoice misplaced,5319.6
+1601,CLM-2506-00555,2025-06-18,STK0126,CF-S02,Expired,Credited,V.Reddy,"Inv ref missing, verified on batch",8037.6
+1603,CLM-2506-01007,2025-06-18,STK0063,CF-E01,Near expiry,Credited,P.Ghosh,"Invoice copy not attached, accepted on stockist ledger",14025.6
+1614,CLM-2506-00284,2025-06-20,STK0038,CF-N02,Near expiry,Credited,S.Tiwari,"Inv ref missing, verified on batch",17564.4
+1615,CLM-2506-00612,2025-06-20,STK0013,CF-N01,Near expiry,Credited,R.Malhotra,Party says invoice misplaced,11138.4
+1628,CLM-2506-01168,2025-06-23,STK0108,CF-S01,Near expiry,Credited,K.Raman,Party says invoice misplaced,26052.0
+1641,CLM-2506-01490,2025-06-24,STK0114,CF-S01,Near expiry,Credited,K.Raman,Party says invoice misplaced,33456.5
+1643,CLM-2506-00181,2025-06-25,STK0008,CF-N01,Expired,Credited,R.Malhotra,"Invoice copy not attached, accepted on stockist ledger",10129.6
+1646,CLM-2506-00995,2025-06-25,STK0063,CF-E01,Near expiry,Credited,P.Ghosh,"Inv ref missing, verified on batch",19780.8
+1652,CLM-2506-01510,2025-06-26,STK0129,CF-S02,Near expiry,Credited,V.Reddy,Party says invoice misplaced,15943.2
+1656,CLM-2506-00697,2025-06-27,STK0113,CF-S01,Expired,Credited,K.Raman,"Invoice copy not attached, accepted on stockist ledger",6801.6
+1659,CLM-2506-01144,2025-06-27,STK0122,CF-S01,Near expiry,Credited,K.Raman,"Invoice copy not attached, accepted on stockist ledger",11493.2
+1667,CLM-2506-01290,2025-06-29,STK0047,CF-N02,Near expiry,Credited,S.Tiwari,"Inv ref missing, verified on batch",30170.4
+1668,CLM-2506-01454,2025-06-29,STK0095,CF-W01,Near expiry,Credited,A.Kulkarni,Party says invoice misplaced,36556.8
+1671,CLM-2506-04124,2025-06-29,STK0048,CF-N02,Short supply,Credited,S.Tiwari,"Invoice copy not attached, accepted on stockist ledger",1989.0
+1677,CLM-2506-04024,2025-06-30,STK0110,CF-S01,Breakage in transit,Credited,K.Raman,Party says invoice misplaced,4097.6
+1694,CLM-2507-01594,2025-07-04,STK0017,CF-N01,Near expiry,Credited,R.Malhotra,Party says invoice misplaced,7737.6
+1696,CLM-2507-00637,2025-07-05,STK0040,CF-N02,Expired,Credited,S.Tiwari,"Inv ref missing, verified on batch",2652.0
+1699,CLM-2507-00337,2025-07-06,STK0075,CF-E01,Near expiry,Credited,P.Ghosh,Party says invoice misplaced,29915.5
+1704,CLM-2507-01035,2025-07-06,STK0061,CF-E01,Near expiry,Credited,P.Ghosh,Party says invoice misplaced,38538.5
+1706,CLM-2507-01179,2025-07-06,STK0102,CF-S01,Near expiry,Credited,K.Raman,"Invoice copy not attached, accepted on stockist ledger",16902.6
+1707,CLM-2507-01205,2025-07-06,STK0130,CF-S02,Near expiry,Credited,V.Reddy,Party says invoice misplaced,3116.8
+1709,CLM-2507-04096,2025-07-06,STK0086,CF-W01,Short supply,Credited,A.Kulkarni,"Invoice copy not attached, accepted on stockist ledger",14902.2
+1713,CLM-2507-00902,2025-07-07,STK0046,CF-N02,Expired,Credited,S.Tiwari,Party says invoice misplaced,7737.6
+1715,CLM-2507-01207,2025-07-07,STK0128,CF-S02,Near expiry,Credited,V.Reddy,"Invoice copy not attached, accepted on stockist ledger",27272.0
+1716,CLM-2507-01924,2025-07-07,STK0113,CF-S01,Near expiry,Credited,K.Raman,Party says invoice misplaced,6988.8
+1723,CLM-2507-00966,2025-07-08,STK0029,CF-N02,Near expiry,Credited,S.Tiwari,"Inv ref missing, verified on batch",22304.6
+1729,CLM-2507-01016,2025-07-09,STK0066,CF-E01,Near expiry,Credited,P.Ghosh,"Inv ref missing, verified on batch",11110.8
+1732,CLM-2507-01059,2025-07-10,STK0091,CF-W01,Near expiry,Credited,A.Kulkarni,Party says invoice misplaced,12043.2
+1736,CLM-2507-00616,2025-07-11,STK0009,CF-N01,Expired,Credited,R.Malhotra,Party says invoice misplaced,2482.2
+1737,CLM-2507-00732,2025-07-11,STK0004,CF-N01,Expired,Credited,R.Malhotra,Party says invoice misplaced,27705.6
+1741,CLM-2507-01863,2025-07-11,STK0098,CF-W01,Near expiry,Credited,A.Kulkarni,"Invoice copy not attached, accepted on stockist ledger",27540.6
+1747,CLM-2507-00015,2025-07-13,STK0049,CF-N02,Near expiry,Credited,S.Tiwari,Party says invoice misplaced,2706.29
+1749,CLM-2507-00838,2025-07-13,STK0023,CF-N01,Near expiry,Credited,R.Malhotra,"Inv ref missing, verified on batch",21233.2
+1753,CLM-2507-00528,2025-07-14,STK0111,CF-S01,Expired,Credited,K.Raman,"Invoice copy not attached, accepted on stockist ledger",26934.6
+1764,CLM-2507-00749,2025-07-17,STK0046,CF-N02,Expired,Credited,S.Tiwari,"Inv ref missing, verified on batch",11201.0
+1767,CLM-2507-01446,2025-07-17,STK0076,CF-W01,Near expiry,Credited,A.Kulkarni,"Invoice copy not attached, accepted on stockist ledger",20467.2
+1768,CLM-2507-01715,2025-07-17,STK0053,CF-E01,Near expiry,Credited,P.Ghosh,Party says invoice misplaced,10264.8
+1792,CLM-2507-00450,2025-07-22,STK0098,CF-W01,Expired,Credited,A.Kulkarni,"Invoice copy not attached, accepted on stockist ledger",22103.4
+1794,CLM-2507-00730,2025-07-22,STK0008,CF-N01,Expired,Credited,R.Malhotra,Party says invoice misplaced,10756.9
+1797,CLM-2507-01193,2025-07-22,STK0108,CF-S01,Near expiry,Credited,K.Raman,"Invoice copy not attached, accepted on stockist ledger",30576.7
+1804,CLM-2507-01212,2025-07-23,STK0141,CF-S02,Near expiry,Credited,V.Reddy,"Inv ref missing, verified on batch",10047.0
+1807,CLM-2507-00117,2025-07-24,STK0099,CF-W01,Near expiry,Credited,A.Kulkarni,"Invoice copy not attached, accepted on stockist ledger",1847.3
+1809,CLM-2507-00466,2025-07-24,STK0109,CF-S01,Expired,Credited,K.Raman,"Inv ref missing, verified on batch",26132.4
+1816,CLM-2507-01083,2025-07-25,STK0082,CF-W01,Near expiry,Credited,A.Kulkarni,Party says invoice misplaced,13441.2
+1817,CLM-2507-01174,2025-07-25,STK0113,CF-S01,Near expiry,Credited,K.Raman,"Inv ref missing, verified on batch",10337.65
+1818,CLM-2507-01455,2025-07-25,STK0097,CF-W01,Near expiry,Credited,A.Kulkarni,Party says invoice misplaced,12077.6
+1819,CLM-2507-04296,2025-07-25,STK0111,CF-S01,Breakage in transit,Credited,K.Raman,Party says invoice misplaced,3466.8
+1823,CLM-2507-04063,2025-07-26,STK0073,CF-E01,Breakage in transit,Credited,P.Ghosh,Party says invoice misplaced,466.3
+1827,CLM-2507-00688,2025-07-27,STK0106,CF-S01,Near expiry,Credited,K.Raman,"Invoice copy not attached, accepted on stockist ledger",16705.0
+1831,CLM-2507-01487,2025-07-27,STK0123,CF-S01,Near expiry,Credited,K.Raman,"Invoice copy not attached, accepted on stockist ledger",13829.4
+1832,CLM-2507-04433,2025-07-27,STK0047,CF-N02,Near expiry,Credited,S.Tiwari,"Inv ref missing, verified on batch",28669.15
+1839,CLM-2507-04360,2025-07-28,STK0135,CF-S02,Breakage in transit,Credited,V.Reddy,Party says invoice misplaced,1966.9
+1851,CLM-2508-00542,2025-08-01,STK0126,CF-S02,Expired,Credited,V.Reddy,Party says invoice misplaced,2824.6
+1855,CLM-2508-00255,2025-08-02,STK0045,CF-N02,Expired,Credited,S.Tiwari,"Invoice copy not attached, accepted on stockist ledger",21157.8
+1861,CLM-2508-01214,2025-08-02,STK0150,CF-S02,Expired,Credited,V.Reddy,Party says invoice misplaced,8865.0
+1862,CLM-2508-04152,2025-08-02,STK0113,CF-S01,Breakage in transit,Credited,K.Raman,"Inv ref missing, verified on batch",988.8
+1863,CLM-2508-04416,2025-08-02,STK0032,CF-N02,Near expiry,Credited,S.Tiwari,"Inv ref missing, verified on batch",8767.2
+1864,CLM-2508-00049,2025-08-03,STK0129,CF-S02,Near expiry,Credited,V.Reddy,Party says invoice misplaced,3177.9
+1868,CLM-2508-01075,2025-08-04,STK0082,CF-W01,Expired,Credited,A.Kulkarni,"Invoice copy not attached, accepted on stockist ledger",31273.2
+1875,CLM-2508-04301,2025-08-05,STK0122,CF-S01,Breakage in transit,Credited,K.Raman,"Inv ref missing, verified on batch",3482.7
+1877,CLM-2508-00903,2025-08-06,STK0028,CF-N02,Expired,Credited,S.Tiwari,Party says invoice misplaced,21091.2
+1879,CLM-2508-01954,2025-08-06,STK0118,CF-S01,Near expiry,Credited,K.Raman,"Inv ref missing, verified on batch",30407.3
+1881,CLM-2508-00691,2025-08-07,STK0125,CF-S01,Expired,Credited,K.Raman,"Inv ref missing, verified on batch",11395.8
+1889,CLM-2508-01355,2025-08-08,STK0112,CF-S01,Near expiry,Credited,K.Raman,"Inv ref missing, verified on batch",7199.5
+1891,CLM-2508-00290,2025-08-09,STK0036,CF-N02,Expired,Credited,S.Tiwari,Party says invoice misplaced,28289.8
+1896,CLM-2508-00994,2025-08-09,STK0075,CF-E01,Expired,Credited,P.Ghosh,Party says invoice misplaced,22058.4
+1903,CLM-2508-00426,2025-08-11,STK0090,CF-W01,Expired,Credited,A.Kulkarni,"Inv ref missing, verified on batch",6915.4
+1905,CLM-2508-00201,2025-08-12,STK0004,CF-N01,Near expiry,Credited,R.Malhotra,Party says invoice misplaced,9295.44
+1906,CLM-2508-00405,2025-08-12,STK0083,CF-W01,Near expiry,Credited,A.Kulkarni,Party says invoice misplaced,17242.2
+1912,CLM-2508-00428,2025-08-13,STK0095,CF-W01,Expired,Credited,A.Kulkarni,Party says invoice misplaced,10616.6
+1921,CLM-2508-04200,2025-08-15,STK0139,CF-S02,Breakage in transit,Credited,V.Reddy,Party says invoice misplaced,1309.7
+1922,CLM-2508-04512,2025-08-15,STK0057,CF-E01,Near expiry,Credited,P.Ghosh,Party says invoice misplaced,18564.0
+1929,CLM-2508-01961,2025-08-17,STK0118,CF-S01,Near expiry,Credited,K.Raman,"Inv ref missing, verified on batch",106129.1
+1935,CLM-2508-00595,2025-08-19,STK0135,CF-S02,Near expiry,Credited,V.Reddy,"Invoice copy not attached, accepted on stockist ledger",19735.3
+1945,CLM-2508-04514,2025-08-20,STK0050,CF-N02,Near expiry,Credited,S.Tiwari,"Inv ref missing, verified on batch",1863.4
+1952,CLM-2508-00283,2025-08-22,STK0047,CF-N02,Expired,Credited,S.Tiwari,"Invoice copy not attached, accepted on stockist ledger",74113.2
+1958,CLM-2508-00950,2025-08-23,STK0027,CF-N02,Expired,Credited,S.Tiwari,Party says invoice misplaced,42411.6
+1960,CLM-2508-01033,2025-08-23,STK0074,CF-E01,Expired,Credited,P.Ghosh,"Inv ref missing, verified on batch",5505.5
+1967,CLM-2508-00962,2025-08-25,STK0028,CF-N02,Near expiry,Credited,S.Tiwari,"Invoice copy not attached, accepted on stockist ledger",24224.2
+1970,CLM-2508-04471,2025-08-25,STK0039,CF-N02,Near expiry,Credited,S.Tiwari,"Inv ref missing, verified on batch",12467.2
+1972,CLM-2508-04448,2025-08-26,STK0047,CF-N02,Near expiry,Credited,S.Tiwari,"Inv ref missing, verified on batch",4728.0
+1979,CLM-2508-04212,2025-08-27,STK0088,CF-W01,Breakage in transit,Credited,A.Kulkarni,"Invoice copy not attached, accepted on stockist ledger",267.9
+1990,CLM-2508-01102,2025-08-30,STK0099,CF-W01,Expired,Credited,A.Kulkarni,Party says invoice misplaced,6737.4
+2017,CLM-2509-00863,2025-09-04,STK0010,CF-N01,Expired,Credited,R.Malhotra,"Invoice copy not attached, accepted on stockist ledger",38369.1
+2026,CLM-2509-04428,2025-09-05,STK0049,CF-N02,Expired,Credited,S.Tiwari,"Invoice copy not attached, accepted on stockist ledger",23562.0
+2043,CLM-2509-00959,2025-09-08,STK0034,CF-N02,Expired,Credited,S.Tiwari,Party says invoice misplaced,5844.3
+2046,CLM-2509-04277,2025-09-08,STK0129,CF-S02,Breakage in transit,Credited,V.Reddy,"Invoice copy not attached, accepted on stockist ledger",4150.3
+2049,CLM-2509-00259,2025-09-09,STK0032,CF-N02,Near expiry,Credited,S.Tiwari,Party says invoice misplaced,12483.6
+2059,CLM-2509-01351,2025-09-10,STK0105,CF-S01,Expired,Credited,K.Raman,Party says invoice misplaced,7564.8
+2061,CLM-2509-04174,2025-09-10,STK0115,CF-S01,Breakage in transit,Credited,K.Raman,"Invoice copy not attached, accepted on stockist ledger",4547.2
+2062,CLM-2509-04245,2025-09-10,STK0045,CF-N02,Short supply,Credited,S.Tiwari,"Invoice copy not attached, accepted on stockist ledger",2472.0
+2078,CLM-2509-01597,2025-09-12,STK0004,CF-N01,Expired,Credited,R.Malhotra,"Invoice copy not attached, accepted on stockist ledger",38064.0
+2089,CLM-2509-04344,2025-09-15,STK0129,CF-S02,Breakage in transit,Credited,V.Reddy,"Inv ref missing, verified on batch",2364.0
+2095,CLM-2509-01365,2025-09-17,STK0145,CF-S02,Expired,Credited,V.Reddy,Party says invoice misplaced,14893.2
+2100,CLM-2509-04072,2025-09-17,STK0099,CF-W01,Breakage in transit,Credited,A.Kulkarni,"Inv ref missing, verified on batch",2206.4
+2118,CLM-2509-04419,2025-09-20,STK0145,CF-S02,Near expiry,Credited,V.Reddy,"Invoice copy not attached, accepted on stockist ledger",35987.9
+2128,CLM-2509-00434,2025-09-22,STK0087,CF-W01,Near expiry,Credited,A.Kulkarni,Party says invoice misplaced,14065.8
+2133,CLM-2509-04503,2025-09-22,STK0077,CF-W01,Near expiry,Credited,A.Kulkarni,"Invoice copy not attached, accepted on stockist ledger",19641.3
+2135,CLM-2509-01477,2025-09-23,STK0112,CF-S01,Near expiry,Credited,K.Raman,"Inv ref missing, verified on batch",5454.4
+2140,CLM-2509-01249,2025-09-24,STK0150,CF-S02,Expired,Credited,V.Reddy,"Inv ref missing, verified on batch",114070.21
+2142,CLM-2509-00030,2025-09-25,STK0089,CF-W01,Near expiry,Credited,A.Kulkarni,"Inv ref missing, verified on batch",8806.0
+2150,CLM-2509-01063,2025-09-26,STK0096,CF-W01,Near expiry,Credited,A.Kulkarni,Party says invoice misplaced,16871.4
+2158,CLM-2509-00230,2025-09-27,STK0007,CF-N01,Near expiry,Credited,R.Malhotra,"Invoice copy not attached, accepted on stockist ledger",1367.6
+2165,CLM-2509-00948,2025-09-28,STK0029,CF-N02,Expired,Credited,S.Tiwari,"Invoice copy not attached, accepted on stockist ledger",42411.6
+2168,CLM-2509-01737,2025-09-28,STK0054,CF-E01,Near expiry,Credited,P.Ghosh,Party says invoice misplaced,945.6
+2180,CLM-2509-01281,2025-09-29,STK0007,CF-N01,Expired,Credited,R.Malhotra,"Inv ref missing, verified on batch",7956.0
+2184,CLM-2509-00105,2025-09-30,STK0063,CF-E01,Near expiry,Credited,P.Ghosh,Party says invoice misplaced,10815.0
+2186,CLM-2509-00260,2025-09-30,STK0035,CF-N02,Near expiry,Credited,S.Tiwari,"Inv ref missing, verified on batch",17454.44
+2200,CLM-2510-04398,2025-10-01,STK0041,CF-N02,Near expiry,Credited,S.Tiwari,Party says invoice misplaced,22379.2
+2204,CLM-2510-00725,2025-10-03,STK0025,CF-N01,Near expiry,Credited,R.Malhotra,"Inv ref missing, verified on batch",3309.6
+2205,CLM-2510-01739,2025-10-03,STK0066,CF-E01,Near expiry,Credited,P.Ghosh,"Invoice copy not attached, accepted on stockist ledger",9521.8
+2209,CLM-2510-00358,2025-10-04,STK0055,CF-E01,Near expiry,Credited,P.Ghosh,Party says invoice misplaced,13080.8
+2222,CLM-2510-00769,2025-10-06,STK0092,CF-W01,Near expiry,Credited,A.Kulkarni,"Inv ref missing, verified on batch",8219.4
+2224,CLM-2510-01959,2025-10-06,STK0114,CF-S01,Near expiry,Credited,K.Raman,Party says invoice misplaced,77650.26
+2239,CLM-2510-02179,2025-10-08,STK0024,CF-N01,Near expiry,Credited,R.Malhotra,"Invoice copy not attached, accepted on stockist ledger",22012.4
+2240,CLM-2510-04214,2025-10-08,STK0130,CF-S02,Short supply,Credited,V.Reddy,Party says invoice misplaced,1071.0
+2243,CLM-2510-00272,2025-10-09,STK0044,CF-N02,Near expiry,Credited,S.Tiwari,"Invoice copy not attached, accepted on stockist ledger",7996.8
+2255,CLM-2510-00371,2025-10-11,STK0067,CF-E01,Expired,Credited,P.Ghosh,"Inv ref missing, verified on batch",8343.0
+2256,CLM-2510-01172,2025-10-11,STK0125,CF-S01,Expired,Credited,K.Raman,Party says invoice misplaced,13716.82
+2259,CLM-2510-04400,2025-10-11,STK0074,CF-E01,Expired,Credited,P.Ghosh,"Invoice copy not attached, accepted on stockist ledger",5505.5
+2261,CLM-2510-02097,2025-10-12,STK0074,CF-E01,Near expiry,Credited,P.Ghosh,"Invoice copy not attached, accepted on stockist ledger",7466.23
+2263,CLM-2507-00907,2025-10-13,STK0050,CF-N02,Expired,Credited,S.Tiwari,"Invoice copy not attached, accepted on stockist ledger",4212.0
+2265,CLM-2510-00031,2025-10-14,STK0100,CF-W01,Expired,Credited,A.Kulkarni,"Inv ref missing, verified on batch",5562.0
+2269,CLM-2510-01798,2025-10-14,STK0077,CF-W01,Expired,Credited,A.Kulkarni,Party says invoice misplaced,45739.2
+2271,CLM-2510-02208,2025-10-14,STK0063,CF-E01,Near expiry,Credited,P.Ghosh,Party says invoice misplaced,29804.4
+2289,CLM-2510-02168,2025-10-16,STK0132,CF-S02,Near expiry,Credited,V.Reddy,"Invoice copy not attached, accepted on stockist ledger",7581.6
+2301,CLM-2510-00367,2025-10-18,STK0063,CF-E01,Near expiry,Credited,P.Ghosh,"Invoice copy not attached, accepted on stockist ledger",17978.4
+2302,CLM-2510-00430,2025-10-18,STK0080,CF-W01,Near expiry,Credited,A.Kulkarni,"Inv ref missing, verified on batch",53978.4
+2303,CLM-2510-02015,2025-10-18,STK0138,CF-S02,Expired,Credited,V.Reddy,"Inv ref missing, verified on batch",6084.0
+2306,CLM-2510-00243,2025-10-19,STK0026,CF-N02,Near expiry,Credited,S.Tiwari,"Inv ref missing, verified on batch",14006.5
+2311,CLM-2510-02188,2025-10-19,STK0031,CF-N02,Near expiry,Credited,S.Tiwari,Party says invoice misplaced,15194.4
+2315,CLM-2510-01547,2025-10-20,STK0021,CF-N01,Near expiry,Credited,R.Malhotra,"Inv ref missing, verified on batch",11201.0
+2334,CLM-2510-01674,2025-10-24,STK0047,CF-N02,Expired,Credited,S.Tiwari,"Invoice copy not attached, accepted on stockist ledger",57120.0
+2338,CLM-2510-00980,2025-10-25,STK0073,CF-E01,Expired,Credited,P.Ghosh,"Invoice copy not attached, accepted on stockist ledger",13566.0
+2343,CLM-2510-01375,2025-10-26,STK0136,CF-S02,Expired,Credited,V.Reddy,"Inv ref missing, verified on batch",6820.71
+2345,CLM-2510-01585,2025-10-26,STK0012,CF-N01,Near expiry,Credited,R.Malhotra,"Invoice copy not attached, accepted on stockist ledger",21683.2
+2351,CLM-2510-00018,2025-10-27,STK0072,CF-E01,Expired,Credited,P.Ghosh,"Inv ref missing, verified on batch",2679.2
+2355,CLM-2510-01957,2025-10-27,STK0119,CF-S01,Expired,Credited,K.Raman,"Invoice copy not attached, accepted on stockist ledger",10164.0
+2357,CLM-2510-02266,2025-10-27,STK0126,CF-S02,Near expiry,Credited,V.Reddy,"Inv ref missing, verified on batch",9456.0
+2358,CLM-2510-04390,2025-10-27,STK0084,CF-W01,Near expiry,Credited,A.Kulkarni,"Invoice copy not attached, accepted on stockist ledger",927.0
+2359,CLM-2510-00407,2025-10-28,STK0099,CF-W01,Expired,Credited,A.Kulkarni,"Inv ref missing, verified on batch",5685.6
+2377,CLM-2510-01524,2025-10-29,STK0132,CF-S02,Near expiry,Credited,V.Reddy,Party says invoice misplaced,7538.3
+2387,CLM-2510-01835,2025-10-30,STK0085,CF-W01,Near expiry,Credited,A.Kulkarni,"Inv ref missing, verified on batch",47552.4
+2389,CLM-2510-02067,2025-10-30,STK0136,CF-S02,Near expiry,Credited,V.Reddy,Party says invoice misplaced,52090.5
+2390,CLM-2510-02194,2025-10-30,STK0043,CF-N02,Near expiry,Credited,S.Tiwari,"Invoice copy not attached, accepted on stockist ledger",10418.1
+2400,CLM-2511-02224,2025-11-01,STK0090,CF-W01,Near expiry,Credited,A.Kulkarni,"Invoice copy not attached, accepted on stockist ledger",7140.0
+2403,CLM-2511-00596,2025-11-02,STK0144,CF-S02,Expired,Credited,V.Reddy,"Inv ref missing, verified on batch",47418.3
+2406,CLM-2511-01694,2025-11-02,STK0028,CF-N02,Expired,Credited,S.Tiwari,Party says invoice misplaced,92746.5
+2407,CLM-2511-02066,2025-11-02,STK0137,CF-S02,Expired,Credited,V.Reddy,"Inv ref missing, verified on batch",2795.1
+2418,CLM-2511-01523,2025-11-04,STK0146,CF-S02,Expired,Credited,V.Reddy,"Inv ref missing, verified on batch",41503.0
+2426,CLM-2511-01640,2025-11-05,STK0050,CF-N02,Near expiry,Credited,S.Tiwari,Party says invoice misplaced,14539.2
+2435,CLM-2511-01263,2025-11-06,STK0132,CF-S02,Near expiry,Credited,V.Reddy,Party says invoice misplaced,20688.5
+2438,CLM-2511-02310,2025-11-06,STK0016,CF-N01,Near expiry,Credited,R.Malhotra,Party says invoice misplaced,13829.4
+2440,CLM-2511-00480,2025-11-07,STK0104,CF-S01,Near expiry,Credited,K.Raman,"Invoice copy not attached, accepted on stockist ledger",52419.1
+2441,CLM-2511-00733,2025-11-07,STK0010,CF-N01,Near expiry,Credited,R.Malhotra,"Inv ref missing, verified on batch",16779.4
+2447,CLM-2511-04469,2025-11-07,STK0088,CF-W01,Near expiry,Credited,A.Kulkarni,"Invoice copy not attached, accepted on stockist ledger",1766.4
+2448,CLM-2511-00001,2025-11-08,STK0020,CF-N01,Expired,Credited,R.Malhotra,Party says invoice misplaced,11803.8
+2452,CLM-2511-01748,2025-11-08,STK0069,CF-E01,Expired,Credited,P.Ghosh,Party says invoice misplaced,60729.9
+2460,CLM-2511-02101,2025-11-09,STK0071,CF-E01,Near expiry,Credited,P.Ghosh,"Inv ref missing, verified on batch",4728.0
+2468,CLM-2511-02433,2025-11-11,STK0060,CF-E01,Near expiry,Credited,P.Ghosh,Party says invoice misplaced,29414.8
+2473,CLM-2511-00231,2025-11-13,STK0010,CF-N01,Near expiry,Credited,R.Malhotra,Party says invoice misplaced,32629.8
+2481,CLM-2511-00703,2025-11-15,STK0122,CF-S01,Near expiry,Credited,K.Raman,Party says invoice misplaced,736.4
+2488,CLM-2511-01405,2025-11-16,STK0032,CF-N02,Near expiry,Credited,S.Tiwari,"Invoice copy not attached, accepted on stockist ledger",12055.5
+2493,CLM-2511-01158,2025-11-17,STK0116,CF-S01,Near expiry,Credited,K.Raman,"Invoice copy not attached, accepted on stockist ledger",3916.8
+2500,CLM-2511-01142,2025-11-18,STK0123,CF-S01,Near expiry,Credited,K.Raman,"Invoice copy not attached, accepted on stockist ledger",16252.6
+2501,CLM-2511-01561,2025-11-18,STK0004,CF-N01,Expired,Credited,R.Malhotra,"Inv ref missing, verified on batch",34750.8
+2513,CLM-2511-01156,2025-11-20,STK0101,CF-S01,Near expiry,Credited,K.Raman,Party says invoice misplaced,4613.79
+2521,CLM-2511-01897,2025-11-21,STK0104,CF-S01,Expired,Credited,K.Raman,"Invoice copy not attached, accepted on stockist ledger",7792.0
+2522,CLM-2511-01908,2025-11-21,STK0125,CF-S01,Expired,Credited,K.Raman,"Inv ref missing, verified on batch",40323.6
+2536,CLM-2511-01014,2025-11-24,STK0074,CF-E01,Expired,Credited,P.Ghosh,"Invoice copy not attached, accepted on stockist ledger",11882.8
+2544,CLM-2511-04497,2025-11-25,STK0124,CF-S01,Expired,Credited,K.Raman,Party says invoice misplaced,11824.8
+2555,CLM-2511-00168,2025-11-28,STK0022,CF-N01,Near expiry,Credited,R.Malhotra,Party says invoice misplaced,33219.6
+2557,CLM-2511-02086,2025-11-28,STK0045,CF-N02,Near expiry,Credited,S.Tiwari,"Invoice copy not attached, accepted on stockist ledger",5612.74
+2564,CLM-2511-02723,2025-11-29,STK0063,CF-E01,Near expiry,Credited,P.Ghosh,"Inv ref missing, verified on batch",16660.8
+2569,CLM-2511-04318,2025-11-30,STK0047,CF-N02,Breakage in transit,Credited,S.Tiwari,"Invoice copy not attached, accepted on stockist ledger",17560.4
+2587,CLM-2512-04454,2025-12-03,STK0112,CF-S01,Near expiry,Credited,K.Raman,Party says invoice misplaced,6505.9
+2595,CLM-2512-04478,2025-12-04,STK0029,CF-N02,Near expiry,Credited,S.Tiwari,"Invoice copy not attached, accepted on stockist ledger",14302.2
+2598,CLM-2512-01746,2025-12-05,STK0056,CF-E01,Expired,Credited,P.Ghosh,"Inv ref missing, verified on batch",17871.7
+2606,CLM-2512-01257,2025-12-06,STK0132,CF-S02,Expired,Credited,V.Reddy,"Inv ref missing, verified on batch",33129.6
+2613,CLM-2512-02235,2025-12-07,STK0079,CF-W01,Expired,Credited,A.Kulkarni,"Inv ref missing, verified on batch",6382.8
+2614,CLM-2512-04246,2025-12-07,STK0127,CF-S02,Breakage in transit,Credited,V.Reddy,"Invoice copy not attached, accepted on stockist ledger",1102.6
+2617,CLM-2512-00002,2025-12-08,STK0003,CF-N01,Expired,Credited,R.Malhotra,"Inv ref missing, verified on batch",4547.2
+2618,CLM-2512-00141,2025-12-08,STK0135,CF-S02,Expired,Credited,V.Reddy,Party says invoice misplaced,1095.45
+2620,CLM-2512-01065,2025-12-08,STK0084,CF-W01,Near expiry,Credited,A.Kulkarni,Party says invoice misplaced,4326.0
+2626,CLM-2512-01131,2025-12-09,STK0105,CF-S01,Expired,Credited,K.Raman,"Inv ref missing, verified on batch",44125.2
+2638,CLM-2512-01861,2025-12-10,STK0092,CF-W01,Expired,Credited,A.Kulkarni,"Invoice copy not attached, accepted on stockist ledger",6382.8
+2651,CLM-2512-00889,2025-12-12,STK0038,CF-N02,Near expiry,Credited,S.Tiwari,"Inv ref missing, verified on batch",17990.0
+2652,CLM-2512-01011,2025-12-12,STK0061,CF-E01,Expired,Credited,P.Ghosh,"Inv ref missing, verified on batch",27856.4
+2654,CLM-2512-02206,2025-12-12,STK0074,CF-E01,Near expiry,Credited,P.Ghosh,"Inv ref missing, verified on batch",9740.0
+2657,CLM-2512-00802,2025-12-13,STK0129,CF-S02,Expired,Credited,V.Reddy,"Inv ref missing, verified on batch",33219.6
+2669,CLM-2512-02730,2025-12-14,STK0063,CF-E01,Near expiry,Credited,P.Ghosh,Party says invoice misplaced,13120.2
+2687,CLM-2512-04427,2025-12-16,STK0060,CF-E01,Near expiry,Credited,P.Ghosh,"Inv ref missing, verified on batch",29414.8
+2697,CLM-2512-00378,2025-12-19,STK0073,CF-E01,Near expiry,Credited,P.Ghosh,"Inv ref missing, verified on batch",526.0
+2702,CLM-2512-01834,2025-12-19,STK0097,CF-W01,Expired,Credited,A.Kulkarni,Party says invoice misplaced,78111.6
+2703,CLM-2512-02173,2025-12-19,STK0133,CF-S02,Near expiry,Credited,V.Reddy,Party says invoice misplaced,24133.2
+2708,CLM-2512-02181,2025-12-20,STK0002,CF-N01,Near expiry,Credited,R.Malhotra,"Invoice copy not attached, accepted on stockist ledger",3726.8
+2717,CLM-2512-01749,2025-12-22,STK0075,CF-E01,Near expiry,Credited,P.Ghosh,"Inv ref missing, verified on batch",82628.13
+2720,CLM-2512-02758,2025-12-22,STK0142,CF-S02,Near expiry,Credited,V.Reddy,Party says invoice misplaced,11229.0
+2729,CLM-2512-00719,2025-12-24,STK0145,CF-S02,Expired,Credited,V.Reddy,"Inv ref missing, verified on batch",6644.4
+2732,CLM-2507-02016,2025-12-24,STK0132,CF-S02,Near expiry,Credited,V.Reddy,Party says invoice misplaced,6926.4
+2748,CLM-2512-02226,2025-12-27,STK0079,CF-W01,Expired,Credited,A.Kulkarni,"Inv ref missing, verified on batch",33558.0
+2758,CLM-2508-00973,2025-12-30,STK0074,CF-E01,Expired,Credited,P.Ghosh,Party says invoice misplaced,12994.8
+2765,CLM-2512-00650,2025-12-31,STK0029,CF-N02,Near expiry,Credited,S.Tiwari,"Inv ref missing, verified on batch",4690.3
+2769,CLM-2512-01904,2025-12-31,STK0103,CF-S01,Expired,Credited,K.Raman,"Invoice copy not attached, accepted on stockist ledger",84445.8
+2771,CLM-2512-04403,2025-12-31,STK0048,CF-N02,Expired,Credited,S.Tiwari,"Inv ref missing, verified on batch",4912.6
+2773,CLM-2601-00603,2026-01-01,STK0148,CF-S02,Expired,Credited,V.Reddy,"Inv ref missing, verified on batch",49986.5
+2781,CLM-2601-01245,2026-01-02,STK0147,CF-S02,Expired,Credited,V.Reddy,"Invoice copy not attached, accepted on stockist ledger",9532.36
+2787,CLM-2601-02280,2026-01-03,STK0025,CF-N01,Near expiry,Credited,R.Malhotra,"Invoice copy not attached, accepted on stockist ledger",35128.8
+2788,CLM-2601-04128,2026-01-03,STK0001,CF-N01,Short supply,Credited,R.Malhotra,"Invoice copy not attached, accepted on stockist ledger",927.0
+2790,CLM-2601-01234,2026-01-04,STK0127,CF-S02,Expired,Credited,V.Reddy,"Inv ref missing, verified on batch",2723.4
+2799,CLM-2601-02592,2026-01-05,STK0148,CF-S02,Near expiry,Credited,V.Reddy,"Invoice copy not attached, accepted on stockist ledger",35161.4
+2800,CLM-2601-04422,2026-01-05,STK0075,CF-E01,Expired,Credited,P.Ghosh,"Invoice copy not attached, accepted on stockist ledger",40976.0
+2808,CLM-2601-00684,2026-01-07,STK0090,CF-W01,Expired,Credited,A.Kulkarni,"Invoice copy not attached, accepted on stockist ledger",3152.0
+2812,CLM-2601-02203,2026-01-07,STK0072,CF-E01,Expired,Credited,P.Ghosh,"Invoice copy not attached, accepted on stockist ledger",1248.0
+2817,CLM-2601-02209,2026-01-08,STK0055,CF-E01,Expired,Credited,P.Ghosh,"Inv ref missing, verified on batch",3546.0
+2826,CLM-2601-04430,2026-01-10,STK0078,CF-W01,Near expiry,Credited,A.Kulkarni,Party says invoice misplaced,2415.7
+2834,CLM-2601-00459,2026-01-12,STK0114,CF-S01,Expired,Credited,K.Raman,"Invoice copy not attached, accepted on stockist ledger",22919.4
+2836,CLM-2601-01350,2026-01-12,STK0105,CF-S01,Near expiry,Credited,K.Raman,Party says invoice misplaced,2057.4
+2841,CLM-2601-00496,2026-01-13,STK0115,CF-S01,Expired,Credited,K.Raman,"Invoice copy not attached, accepted on stockist ledger",17983.8
+2844,CLM-2601-01247,2026-01-13,STK0137,CF-S02,Near expiry,Credited,V.Reddy,"Invoice copy not attached, accepted on stockist ledger",6081.9
+2847,CLM-2601-01677,2026-01-13,STK0031,CF-N02,Near expiry,Credited,S.Tiwari,"Inv ref missing, verified on batch",28457.97
+2859,CLM-2601-02279,2026-01-14,STK0132,CF-S02,Expired,Credited,V.Reddy,"Inv ref missing, verified on batch",3642.1
+2860,CLM-2601-04336,2026-01-14,STK0079,CF-W01,Breakage in transit,Credited,A.Kulkarni,Party says invoice misplaced,1953.32
+2862,CLM-2601-02119,2026-01-15,STK0097,CF-W01,Expired,Credited,A.Kulkarni,"Invoice copy not attached, accepted on stockist ledger",19563.6
+2864,CLM-2601-00082,2026-01-16,STK0034,CF-N02,Expired,Credited,S.Tiwari,"Inv ref missing, verified on batch",1573.62
+2872,CLM-2601-01182,2026-01-17,STK0113,CF-S01,Near expiry,Credited,K.Raman,Party says invoice misplaced,31174.68
+2883,CLM-2601-02104,2026-01-19,STK0061,CF-E01,Near expiry,Credited,P.Ghosh,"Invoice copy not attached, accepted on stockist ledger",7707.7
+2895,CLM-2601-01069,2026-01-21,STK0087,CF-W01,Near expiry,Credited,A.Kulkarni,Party says invoice misplaced,5222.0
+2896,CLM-2601-02490,2026-01-21,STK0097,CF-W01,Near expiry,Credited,A.Kulkarni,"Invoice copy not attached, accepted on stockist ledger",34569.6
+2906,CLM-2601-04444,2026-01-23,STK0029,CF-N02,Expired,Credited,S.Tiwari,"Inv ref missing, verified on batch",21877.2
+2908,CLM-2601-01197,2026-01-24,STK0132,CF-S02,Near expiry,Credited,V.Reddy,"Inv ref missing, verified on batch",12923.4
+2910,CLM-2601-01738,2026-01-24,STK0052,CF-E01,Expired,Credited,P.Ghosh,"Inv ref missing, verified on batch",2364.0
+2917,CLM-2601-00606,2026-01-25,STK0142,CF-S02,Expired,Credited,V.Reddy,Party says invoice misplaced,39192.5
+2918,CLM-2601-00782,2026-01-25,STK0114,CF-S01,Near expiry,Credited,K.Raman,Party says invoice misplaced,2022.3
+2923,CLM-2601-01452,2026-01-25,STK0089,CF-W01,Near expiry,Credited,A.Kulkarni,Party says invoice misplaced,21220.5
+2931,CLM-2601-01462,2026-01-26,STK0089,CF-W01,Near expiry,Credited,A.Kulkarni,Party says invoice misplaced,11343.4
+2939,CLM-2601-04421,2026-01-27,STK0019,CF-N01,Expired,Credited,R.Malhotra,"Invoice copy not attached, accepted on stockist ledger",20806.9
+2955,CLM-2601-02398,2026-01-29,STK0050,CF-N02,Near expiry,Credited,S.Tiwari,"Inv ref missing, verified on batch",18295.2
+2960,CLM-2601-02552,2026-01-30,STK0120,CF-S01,Near expiry,Credited,K.Raman,"Invoice copy not attached, accepted on stockist ledger",25811.0
+2961,CLM-2601-00171,2026-01-31,STK0012,CF-N01,Expired,Credited,R.Malhotra,"Invoice copy not attached, accepted on stockist ledger",17145.6
+2964,CLM-2601-02719,2026-01-31,STK0035,CF-N02,Near expiry,Credited,S.Tiwari,Party says invoice misplaced,6264.6
+2966,CLM-2602-01285,2026-02-01,STK0016,CF-N01,Near expiry,Credited,R.Malhotra,Party says invoice misplaced,2608.66
+2970,CLM-2602-04282,2026-02-01,STK0028,CF-N02,Breakage in transit,Credited,S.Tiwari,Party says invoice misplaced,2842.8
+2981,CLM-2602-00399,2026-02-04,STK0091,CF-W01,Expired,Credited,A.Kulkarni,"Inv ref missing, verified on batch",7501.2
+2986,CLM-2602-04286,2026-02-04,STK0074,CF-E01,Short supply,Credited,P.Ghosh,"Invoice copy not attached, accepted on stockist ledger",1536.6
+2988,CLM-2602-04420,2026-02-04,STK0072,CF-E01,Expired,Credited,P.Ghosh,"Inv ref missing, verified on batch",1248.0
+2995,CLM-2602-02566,2026-02-05,STK0112,CF-S01,Near expiry,Credited,K.Raman,Party says invoice misplaced,22557.6
+3026,CLM-2602-01604,2026-02-09,STK0018,CF-N01,Near expiry,Credited,R.Malhotra,"Invoice copy not attached, accepted on stockist ledger",1786.7
+3032,CLM-2602-02536,2026-02-09,STK0109,CF-S01,Near expiry,Credited,K.Raman,Party says invoice misplaced,4998.0
+3046,CLM-2602-01890,2026-02-11,STK0114,CF-S01,Near expiry,Credited,K.Raman,"Invoice copy not attached, accepted on stockist ledger",12323.4
+3047,CLM-2602-02176,2026-02-11,STK0008,CF-N01,Expired,Credited,R.Malhotra,"Invoice copy not attached, accepted on stockist ledger",13830.8
+3048,CLM-2602-04423,2026-02-11,STK0131,CF-S02,Near expiry,Credited,V.Reddy,"Invoice copy not attached, accepted on stockist ledger",4822.2
+3060,CLM-2602-01139,2026-02-14,STK0103,CF-S01,Expired,Credited,K.Raman,Party says invoice misplaced,26611.4
+3067,CLM-2602-01044,2026-02-16,STK0061,CF-E01,Expired,Credited,P.Ghosh,"Inv ref missing, verified on batch",31201.8
+3074,CLM-2602-02028,2026-02-17,STK0140,CF-S02,Near expiry,Credited,V.Reddy,"Inv ref missing, verified on batch",33928.2
+3077,CLM-2602-00884,2026-02-18,STK0023,CF-N01,Expired,Credited,R.Malhotra,"Invoice copy not attached, accepted on stockist ledger",3420.0
+3078,CLM-2602-01457,2026-02-18,STK0078,CF-W01,Near expiry,Credited,A.Kulkarni,"Invoice copy not attached, accepted on stockist ledger",2998.8
+3081,CLM-2602-01306,2026-02-19,STK0049,CF-N02,Near expiry,Credited,S.Tiwari,"Invoice copy not attached, accepted on stockist ledger",1251.9
+3083,CLM-2602-02054,2026-02-19,STK0144,CF-S02,Near expiry,Credited,V.Reddy,"Invoice copy not attached, accepted on stockist ledger",59652.4
+3085,CLM-2602-02437,2026-02-19,STK0055,CF-E01,Expired,Credited,P.Ghosh,Party says invoice misplaced,12662.0
+3086,CLM-2602-02728,2026-02-19,STK0051,CF-E01,Near expiry,Credited,P.Ghosh,"Inv ref missing, verified on batch",10389.6
+3089,CLM-2602-04491,2026-02-19,STK0129,CF-S02,Near expiry,Credited,V.Reddy,"Inv ref missing, verified on batch",135660.0
+3096,CLM-2602-00999,2026-02-21,STK0058,CF-E01,Expired,Credited,P.Ghosh,"Inv ref missing, verified on batch",10626.7
+3100,CLM-2602-00800,2026-02-22,STK0148,CF-S02,Expired,Credited,V.Reddy,"Invoice copy not attached, accepted on stockist ledger",12258.0
+3106,CLM-2602-02143,2026-02-22,STK0121,CF-S01,Near expiry,Credited,K.Raman,Party says invoice misplaced,63214.9
+3112,CLM-2602-01822,2026-02-23,STK0100,CF-W01,Near expiry,Credited,A.Kulkarni,"Inv ref missing, verified on batch",31456.2
+3121,CLM-2602-04513,2026-02-24,STK0135,CF-S02,Expired,Credited,V.Reddy,"Inv ref missing, verified on batch",25373.6
+3124,CLM-2602-02453,2026-02-25,STK0052,CF-E01,Near expiry,Credited,P.Ghosh,Party says invoice misplaced,3811.5
+3128,CLM-2602-01209,2026-02-26,STK0138,CF-S02,Near expiry,Credited,V.Reddy,"Invoice copy not attached, accepted on stockist ledger",2072.0
+3132,CLM-2602-02239,2026-02-26,STK0087,CF-W01,Near expiry,Credited,A.Kulkarni,"Inv ref missing, verified on batch",17324.2
+3139,CLM-2602-01824,2026-02-27,STK0100,CF-W01,Near expiry,Credited,A.Kulkarni,Party says invoice misplaced,6950.4
+3148,CLM-2602-02674,2026-02-28,STK0051,CF-E01,Near expiry,Credited,P.Ghosh,Party says invoice misplaced,6801.6
+3152,CLM-2603-02113,2026-03-01,STK0062,CF-E01,Near expiry,Credited,P.Ghosh,"Inv ref missing, verified on batch",263.0
+3156,CLM-2603-00775,2026-03-03,STK0083,CF-W01,Expired,Credited,A.Kulkarni,Party says invoice misplaced,2419.6
+3162,CLM-2603-01287,2026-03-04,STK0037,CF-N02,Expired,Credited,S.Tiwari,"Inv ref missing, verified on batch",3726.5
+3169,CLM-2603-04155,2026-03-05,STK0068,CF-E01,Short supply,Credited,P.Ghosh,Party says invoice misplaced,4879.15
+3175,CLM-2603-04477,2026-03-06,STK0084,CF-W01,Expired,Credited,A.Kulkarni,"Invoice copy not attached, accepted on stockist ledger",3191.4
+3180,CLM-2603-01985,2026-03-07,STK0128,CF-S02,Expired,Credited,V.Reddy,"Inv ref missing, verified on batch",86101.6
+3183,CLM-2603-02410,2026-03-07,STK0074,CF-E01,Near expiry,Credited,P.Ghosh,Party says invoice misplaced,6140.4
+3188,CLM-2603-02707,2026-03-07,STK0135,CF-S02,Near expiry,Credited,V.Reddy,"Inv ref missing, verified on batch",4284.0
+3192,CLM-2603-01322,2026-03-08,STK0053,CF-E01,Expired,Credited,P.Ghosh,Party says invoice misplaced,418.4
+3207,CLM-2603-02736,2026-03-10,STK0094,CF-W01,Expired,Credited,A.Kulkarni,"Inv ref missing, verified on batch",7800.0
+3216,CLM-2603-02117,2026-03-12,STK0085,CF-W01,Near expiry,Credited,A.Kulkarni,"Invoice copy not attached, accepted on stockist ledger",5314.8
+3217,CLM-2603-02277,2026-03-12,STK0133,CF-S02,Near expiry,Credited,V.Reddy,"Inv ref missing, verified on batch",29856.6
+3228,CLM-2603-00888,2026-03-14,STK0045,CF-N02,Expired,Credited,S.Tiwari,"Inv ref missing, verified on batch",26599.5
+3231,CLM-2507-01441,2026-03-14,STK0083,CF-W01,Near expiry,Credited,A.Kulkarni,"Invoice copy not attached, accepted on stockist ledger",10389.6
+3233,CLM-2603-01702,2026-03-14,STK0047,CF-N02,Expired,Credited,S.Tiwari,Party says invoice misplaced,60388.0
+3243,CLM-2603-02355,2026-03-16,STK0045,CF-N02,Expired,Credited,S.Tiwari,Party says invoice misplaced,31605.6
+3245,CLM-2603-01196,2026-03-17,STK0127,CF-S02,Expired,Credited,V.Reddy,Party says invoice misplaced,16921.8
+3257,CLM-2603-02763,2026-03-18,STK0129,CF-S02,Near expiry,Credited,V.Reddy,Party says invoice misplaced,4065.6
+3259,CLM-2603-01387,2026-03-19,STK0001,CF-N01,Expired,Credited,R.Malhotra,"Inv ref missing, verified on batch",13641.6
+3270,CLM-2509-02133,2026-03-20,STK0107,CF-S01,Near expiry,Credited,K.Raman,Party says invoice misplaced,21622.8
+3274,CLM-2601-02096,2026-03-21,STK0072,CF-E01,Expired,Credited,P.Ghosh,"Inv ref missing, verified on batch",3244.8
+3284,CLM-2603-01064,2026-03-23,STK0097,CF-W01,Expired,Credited,A.Kulkarni,Party says invoice misplaced,24781.8
+3290,CLM-2603-02670,2026-03-24,STK0048,CF-N02,Near expiry,Credited,S.Tiwari,Party says invoice misplaced,1948.1
+3295,CLM-2603-01313,2026-03-25,STK0051,CF-E01,Expired,Credited,P.Ghosh,Party says invoice misplaced,3268.3
+3299,CLM-2603-01530,2026-03-26,STK0010,CF-N01,Near expiry,Credited,R.Malhotra,"Inv ref missing, verified on batch",16319.5
+3313,CLM-2603-02874,2026-03-28,STK0080,CF-W01,Near expiry,Credited,A.Kulkarni,"Invoice copy not attached, accepted on stockist ledger",55790.4
+3315,CLM-2603-01152,2026-03-29,STK0116,CF-S01,Expired,Credited,K.Raman,Party says invoice misplaced,10463.6
+3317,CLM-2603-01613,2026-03-29,STK0018,CF-N01,Near expiry,Credited,R.Malhotra,"Invoice copy not attached, accepted on stockist ledger",16581.6
+3318,CLM-2603-01630,2026-03-29,STK0040,CF-N02,Near expiry,Credited,S.Tiwari,"Inv ref missing, verified on batch",6548.5
+3319,CLM-2603-01765,2026-03-29,STK0065,CF-E01,Near expiry,Credited,P.Ghosh,"Inv ref missing, verified on batch",12997.92
+3320,CLM-2603-01974,2026-03-29,STK0134,CF-S02,Near expiry,Credited,V.Reddy,Party says invoice misplaced,25258.5
+3325,CLM-2603-00816,2026-03-30,STK0004,CF-N01,Expired,Credited,R.Malhotra,"Inv ref missing, verified on batch",21253.4
+3326,CLM-2603-01185,2026-03-30,STK0102,CF-S01,Expired,Credited,K.Raman,"Invoice copy not attached, accepted on stockist ledger",4393.2
+3329,CLM-2603-01629,2026-03-31,STK0045,CF-N02,Near expiry,Credited,S.Tiwari,"Inv ref missing, verified on batch",19281.68
+3333,CLM-2604-01610,2026-04-01,STK0004,CF-N01,Near expiry,Credited,R.Malhotra,"Inv ref missing, verified on batch",56406.0
+3344,CLM-2509-00668,2026-04-03,STK0060,CF-E01,Near expiry,Credited,P.Ghosh,"Inv ref missing, verified on batch",22300.3
+3347,CLM-2604-01384,2026-04-03,STK0012,CF-N01,Expired,Credited,R.Malhotra,"Invoice copy not attached, accepted on stockist ledger",1790.94
+3357,CLM-2604-02611,2026-04-04,STK0147,CF-S02,Expired,Credited,V.Reddy,"Inv ref missing, verified on batch",4336.8
+3366,CLM-2604-02593,2026-04-05,STK0129,CF-S02,Expired,Credited,V.Reddy,"Inv ref missing, verified on batch",37499.0
+3373,CLM-2604-01949,2026-04-06,STK0103,CF-S01,Near expiry,Credited,K.Raman,"Inv ref missing, verified on batch",172414.4
+3379,CLM-2604-00885,2026-04-07,STK0018,CF-N01,Expired,Credited,R.Malhotra,"Invoice copy not attached, accepted on stockist ledger",1459.2
+3380,CLM-2604-01458,2026-04-07,STK0094,CF-W01,Expired,Credited,A.Kulkarni,"Invoice copy not attached, accepted on stockist ledger",2874.7
+3382,CLM-2604-02033,2026-04-07,STK0137,CF-S02,Near expiry,Credited,V.Reddy,Party says invoice misplaced,22000.8
+3385,CLM-2604-02949,2026-04-07,STK0017,CF-N01,Near expiry,Credited,R.Malhotra,"Inv ref missing, verified on batch",173125.71
+3387,CLM-2604-01204,2026-04-08,STK0134,CF-S02,Expired,Credited,V.Reddy,"Invoice copy not attached, accepted on stockist ledger",11226.0
+3389,CLM-2604-01433,2026-04-08,STK0065,CF-E01,Near expiry,Credited,P.Ghosh,"Inv ref missing, verified on batch",9729.2
+3392,CLM-2604-01654,2026-04-08,STK0045,CF-N02,Near expiry,Credited,S.Tiwari,"Inv ref missing, verified on batch",865.2
+3393,CLM-2604-04043,2026-04-08,STK0092,CF-W01,Short supply,Credited,A.Kulkarni,Party says invoice misplaced,4019.2
+3396,CLM-2604-01431,2026-04-09,STK0066,CF-E01,Expired,Credited,P.Ghosh,"Inv ref missing, verified on batch",11304.6
+3398,CLM-2604-02053,2026-04-09,STK0132,CF-S02,Expired,Credited,V.Reddy,"Inv ref missing, verified on batch",39841.2
+3412,CLM-2604-02717,2026-04-10,STK0028,CF-N02,Expired,Credited,S.Tiwari,"Invoice copy not attached, accepted on stockist ledger",44310.26
+3417,CLM-2604-04438,2026-04-11,STK0113,CF-S01,Near expiry,Credited,K.Raman,"Invoice copy not attached, accepted on stockist ledger",4675.2
+3418,CLM-2604-04474,2026-04-11,STK0051,CF-E01,Near expiry,Credited,P.Ghosh,"Invoice copy not attached, accepted on stockist ledger",10452.0
+3423,CLM-2604-02699,2026-04-12,STK0145,CF-S02,Expired,Credited,V.Reddy,"Inv ref missing, verified on batch",12662.0
+3425,CLM-2604-02987,2026-04-12,STK0134,CF-S02,Near expiry,Credited,V.Reddy,"Invoice copy not attached, accepted on stockist ledger",19030.2
+3427,CLM-2604-01199,2026-04-13,STK0126,CF-S02,Expired,Credited,V.Reddy,"Inv ref missing, verified on batch",11638.2
+3434,CLM-2604-02920,2026-04-13,STK0149,CF-S02,Near expiry,Credited,V.Reddy,Party says invoice misplaced,24155.2
+3438,CLM-2604-01181,2026-04-15,STK0108,CF-S01,Expired,Credited,K.Raman,"Inv ref missing, verified on batch",16548.0
+3450,CLM-2604-02738,2026-04-17,STK0091,CF-W01,Expired,Credited,A.Kulkarni,"Invoice copy not attached, accepted on stockist ledger",123021.6
+3454,CLM-2604-02713,2026-04-18,STK0019,CF-N01,Expired,Credited,R.Malhotra,"Invoice copy not attached, accepted on stockist ledger",14851.2
+3457,CLM-2604-01642,2026-04-19,STK0044,CF-N02,Near expiry,Credited,S.Tiwari,Party says invoice misplaced,5283.6
+3462,CLM-2604-02828,2026-04-20,STK0061,CF-E01,Near expiry,Credited,P.Ghosh,"Invoice copy not attached, accepted on stockist ledger",3182.4
+3465,CLM-2604-02578,2026-04-21,STK0111,CF-S01,Near expiry,Credited,K.Raman,Party says invoice misplaced,38115.0
+3469,CLM-2604-04482,2026-04-21,STK0149,CF-S02,Expired,Credited,V.Reddy,Party says invoice misplaced,18793.8
+3473,CLM-2604-01202,2026-04-23,STK0137,CF-S02,Expired,Credited,V.Reddy,Party says invoice misplaced,11638.2
+3481,CLM-2604-02306,2026-04-24,STK0017,CF-N01,Near expiry,Credited,R.Malhotra,"Invoice copy not attached, accepted on stockist ledger",20512.8
+3484,CLM-2604-01948,2026-04-25,STK0114,CF-S01,Near expiry,Credited,K.Raman,"Invoice copy not attached, accepted on stockist ledger",118200.0
+3490,CLM-2604-02950,2026-04-26,STK0016,CF-N01,Near expiry,Credited,R.Malhotra,"Inv ref missing, verified on batch",19188.0
+3495,CLM-2604-01789,2026-04-27,STK0087,CF-W01,Near expiry,Credited,A.Kulkarni,"Inv ref missing, verified on batch",24697.2
+3496,CLM-2604-01989,2026-04-27,STK0139,CF-S02,Near expiry,Credited,V.Reddy,"Inv ref missing, verified on batch",19891.2
+3499,CLM-2604-02684,2026-04-27,STK0087,CF-W01,Near expiry,Credited,A.Kulkarni,"Inv ref missing, verified on batch",6191.8
+3506,CLM-2604-04413,2026-04-28,STK0105,CF-S01,Near expiry,Credited,K.Raman,"Invoice copy not attached, accepted on stockist ledger",946.8
+3509,CLM-2604-01761,2026-04-29,STK0067,CF-E01,Near expiry,Credited,P.Ghosh,"Invoice copy not attached, accepted on stockist ledger",18045.6
+3510,CLM-2604-01766,2026-04-29,STK0071,CF-E01,Expired,Credited,P.Ghosh,"Invoice copy not attached, accepted on stockist ledger",25760.7
+3513,CLM-2604-02029,2026-04-29,STK0140,CF-S02,Near expiry,Credited,V.Reddy,Party says invoice misplaced,14811.39
+3517,CLM-2604-02650,2026-04-29,STK0138,CF-S02,Near expiry,Credited,V.Reddy,"Inv ref missing, verified on batch",3978.8
+3527,CLM-2604-02811,2026-04-30,STK0039,CF-N02,Near expiry,Credited,S.Tiwari,"Invoice copy not attached, accepted on stockist ledger",1999.2
+3528,CLM-2604-04261,2026-04-30,STK0010,CF-N01,Breakage in transit,Credited,R.Malhotra,"Invoice copy not attached, accepted on stockist ledger",2981.1
+3540,CLM-2605-04361,2026-05-02,STK0116,CF-S01,Breakage in transit,Credited,K.Raman,Party says invoice misplaced,1113.6
+3541,CLM-2605-01886,2026-05-03,STK0123,CF-S01,Near expiry,Credited,K.Raman,"Inv ref missing, verified on batch",9355.0
+3542,CLM-2605-01973,2026-05-03,STK0139,CF-S02,Near expiry,Credited,V.Reddy,Party says invoice misplaced,18148.7
+3546,CLM-2605-02629,2026-05-03,STK0146,CF-S02,Near expiry,Credited,V.Reddy,"Inv ref missing, verified on batch",16771.3
+3555,CLM-2605-01975,2026-05-05,STK0143,CF-S02,Near expiry,Credited,V.Reddy,"Inv ref missing, verified on batch",11413.1
+3562,CLM-2605-01308,2026-05-07,STK0031,CF-N02,Expired,Credited,S.Tiwari,"Invoice copy not attached, accepted on stockist ledger",1893.52
+3571,CLM-2605-02893,2026-05-08,STK0112,CF-S01,Near expiry,Credited,K.Raman,"Inv ref missing, verified on batch",30084.41
+3572,CLM-2605-01756,2026-05-09,STK0067,CF-E01,Near expiry,Credited,P.Ghosh,"Inv ref missing, verified on batch",21516.5
+3574,CLM-2605-01827,2026-05-09,STK0088,CF-W01,Expired,Credited,A.Kulkarni,"Invoice copy not attached, accepted on stockist ledger",7833.6
+3578,CLM-2605-04103,2026-05-09,STK0101,CF-S01,Breakage in transit,Credited,K.Raman,Party says invoice misplaced,6819.1
+3582,CLM-2605-02603,2026-05-10,STK0133,CF-S02,Expired,Credited,V.Reddy,"Inv ref missing, verified on batch",33214.2
+3587,CLM-2605-02107,2026-05-11,STK0069,CF-E01,Near expiry,Credited,P.Ghosh,"Invoice copy not attached, accepted on stockist ledger",3929.1
+3596,CLM-2605-04488,2026-05-12,STK0025,CF-N01,Near expiry,Credited,R.Malhotra,"Inv ref missing, verified on batch",26846.4
+3601,CLM-2605-01644,2026-05-14,STK0030,CF-N02,Expired,Credited,S.Tiwari,"Invoice copy not attached, accepted on stockist ledger",11085.2
+3603,CLM-2605-01966,2026-05-14,STK0121,CF-S01,Near expiry,Credited,K.Raman,"Inv ref missing, verified on batch",8468.6
+3606,CLM-2605-04466,2026-05-14,STK0108,CF-S01,Expired,Credited,K.Raman,"Inv ref missing, verified on batch",175786.8
+3609,CLM-2605-02111,2026-05-15,STK0071,CF-E01,Expired,Credited,P.Ghosh,"Inv ref missing, verified on batch",2420.8
+3628,CLM-2605-01535,2026-05-19,STK0013,CF-N01,Expired,Credited,R.Malhotra,"Invoice copy not attached, accepted on stockist ledger",22639.1
+3630,CLM-2605-02200,2026-05-19,STK0041,CF-N02,Near expiry,Credited,S.Tiwari,"Inv ref missing, verified on batch",5115.6
+3637,CLM-2605-02190,2026-05-20,STK0050,CF-N02,Near expiry,Credited,S.Tiwari,"Invoice copy not attached, accepted on stockist ledger",1714.7
+3644,CLM-2605-02765,2026-05-21,STK0024,CF-N01,Near expiry,Credited,R.Malhotra,Party says invoice misplaced,111955.2
+3648,CLM-2605-01324,2026-05-22,STK0074,CF-E01,Expired,Credited,P.Ghosh,"Inv ref missing, verified on batch",736.4
+3651,CLM-2605-02783,2026-05-22,STK0001,CF-N01,Near expiry,Credited,R.Malhotra,"Invoice copy not attached, accepted on stockist ledger",48580.2
+3657,CLM-2605-02038,2026-05-23,STK0144,CF-S02,Expired,Credited,V.Reddy,Party says invoice misplaced,3148.8
+3673,CLM-2605-01854,2026-05-26,STK0089,CF-W01,Expired,Credited,A.Kulkarni,"Inv ref missing, verified on batch",15444.8
+3686,CLM-2605-04442,2026-05-27,STK0086,CF-W01,Near expiry,Credited,A.Kulkarni,"Inv ref missing, verified on batch",47178.6
+3690,CLM-2605-02687,2026-05-29,STK0087,CF-W01,Near expiry,Credited,A.Kulkarni,"Invoice copy not attached, accepted on stockist ledger",4998.0
+3695,CLM-2605-04402,2026-05-30,STK0056,CF-E01,Near expiry,Credited,P.Ghosh,"Inv ref missing, verified on batch",30911.05
+3697,CLM-2605-00883,2026-05-31,STK0022,CF-N01,Expired,Credited,R.Malhotra,"Inv ref missing, verified on batch",5733.4
+3699,CLM-2605-04388,2026-05-31,STK0020,CF-N01,Expired,Credited,R.Malhotra,"Invoice copy not attached, accepted on stockist ledger",31579.8
+3703,CLM-2606-02865,2026-06-01,STK0079,CF-W01,Near expiry,Credited,A.Kulkarni,"Invoice copy not attached, accepted on stockist ledger",26492.8
+3704,CLM-2606-02922,2026-06-01,STK0148,CF-S02,Near expiry,Credited,V.Reddy,"Inv ref missing, verified on batch",33213.4
+3712,CLM-2606-02396,2026-06-02,STK0043,CF-N02,Expired,Credited,S.Tiwari,"Invoice copy not attached, accepted on stockist ledger",2456.3
+3720,CLM-2606-02823,2026-06-03,STK0061,CF-E01,Near expiry,Credited,P.Ghosh,"Invoice copy not attached, accepted on stockist ledger",124807.2
+3723,CLM-2606-01916,2026-06-04,STK0119,CF-S01,Expired,Credited,K.Raman,"Inv ref missing, verified on batch",8371.2
+3724,CLM-2606-01922,2026-06-04,STK0114,CF-S01,Expired,Credited,K.Raman,"Inv ref missing, verified on batch",2995.16
+3725,CLM-2606-02944,2026-06-04,STK0143,CF-S02,Near expiry,Credited,V.Reddy,"Invoice copy not attached, accepted on stockist ledger",3726.8
+3726,CLM-2606-02964,2026-06-04,STK0111,CF-S01,Near expiry,Credited,K.Raman,"Inv ref missing, verified on batch",3811.5
+3737,CLM-2606-02535,2026-06-06,STK0092,CF-W01,Expired,Credited,A.Kulkarni,Party says invoice misplaced,37945.6
+3739,CLM-2606-02702,2026-06-06,STK0133,CF-S02,Near expiry,Credited,V.Reddy,"Inv ref missing, verified on batch",9101.2
+3752,CLM-2606-02978,2026-06-08,STK0061,CF-E01,Near expiry,Credited,P.Ghosh,"Invoice copy not attached, accepted on stockist ledger",8385.3
+3756,CLM-2606-01870,2026-06-09,STK0087,CF-W01,Expired,Credited,A.Kulkarni,"Inv ref missing, verified on batch",23406.1
+3768,CLM-2606-02622,2026-06-11,STK0127,CF-S02,Near expiry,Credited,V.Reddy,"Inv ref missing, verified on batch",6796.8
+3770,CLM-2606-01628,2026-06-12,STK0032,CF-N02,Near expiry,Credited,S.Tiwari,Party says invoice misplaced,11787.3
+3771,CLM-2606-01633,2026-06-12,STK0044,CF-N02,Near expiry,Credited,S.Tiwari,"Inv ref missing, verified on batch",7858.2
+3773,CLM-2606-02501,2026-06-12,STK0087,CF-W01,Near expiry,Credited,A.Kulkarni,"Invoice copy not attached, accepted on stockist ledger",18751.6
+3781,CLM-2606-01872,2026-06-13,STK0121,CF-S01,Expired,Credited,K.Raman,Party says invoice misplaced,142086.0
+3788,CLM-2606-02282,2026-06-14,STK0003,CF-N01,Expired,Credited,R.Malhotra,Party says invoice misplaced,32272.8
+3794,CLM-2606-01782,2026-06-16,STK0096,CF-W01,Expired,Credited,A.Kulkarni,"Inv ref missing, verified on batch",17990.0
+3797,CLM-2606-02669,2026-06-16,STK0046,CF-N02,Near expiry,Credited,S.Tiwari,Party says invoice misplaced,1966.9
+3799,CLM-2606-02901,2026-06-16,STK0122,CF-S01,Near expiry,Credited,K.Raman,Party says invoice misplaced,28298.4
+3805,CLM-2606-01679,2026-06-18,STK0029,CF-N02,Expired,Credited,S.Tiwari,Party says invoice misplaced,6203.3
+3813,CLM-2606-04450,2026-06-18,STK0086,CF-W01,Expired,Credited,A.Kulkarni,Party says invoice misplaced,4677.5
+3816,CLM-2606-02892,2026-06-19,STK0114,CF-S01,Near expiry,Credited,K.Raman,"Invoice copy not attached, accepted on stockist ledger",45102.34
+3819,CLM-2606-02037,2026-06-20,STK0138,CF-S02,Expired,Credited,V.Reddy,"Inv ref missing, verified on batch",6374.4
+3822,CLM-2606-02295,2026-06-20,STK0011,CF-N01,Near expiry,Credited,R.Malhotra,"Invoice copy not attached, accepted on stockist ledger",82066.7
+3824,CLM-2606-02462,2026-06-21,STK0052,CF-E01,Near expiry,Credited,P.Ghosh,Party says invoice misplaced,1122.6
+3837,CLM-2606-01810,2026-06-24,STK0097,CF-W01,Expired,Credited,A.Kulkarni,"Invoice copy not attached, accepted on stockist ledger",10152.8
+3839,CLM-2606-02767,2026-06-24,STK0023,CF-N01,Near expiry,Credited,R.Malhotra,Party says invoice misplaced,107814.0
+3841,CLM-2606-04039,2026-06-24,STK0023,CF-N01,Breakage in transit,Credited,R.Malhotra,"Invoice copy not attached, accepted on stockist ledger",768.0
+3848,CLM-2606-02369,2026-06-26,STK0047,CF-N02,Near expiry,Credited,S.Tiwari,"Inv ref missing, verified on batch",59466.4
+3849,CLM-2606-04456,2026-06-26,STK0143,CF-S02,Near expiry,Credited,V.Reddy,Party says invoice misplaced,3726.8
+3850,CLM-2606-04479,2026-06-26,STK0141,CF-S02,Expired,Credited,V.Reddy,"Inv ref missing, verified on batch",15540.0
+3851,CLM-2606-04510,2026-06-26,STK0046,CF-N02,Near expiry,Credited,S.Tiwari,Party says invoice misplaced,7977.2
+3860,CLM-2606-02685,2026-06-27,STK0088,CF-W01,Near expiry,Credited,A.Kulkarni,"Inv ref missing, verified on batch",3852.0
+3864,CLM-2606-04011,2026-06-27,STK0154,CF-N02,Breakage in transit,Credited,S.Tiwari,Party says invoice misplaced,4303.6
+3868,CLM-2606-01784,2026-06-28,STK0088,CF-W01,Near expiry,Credited,A.Kulkarni,Party says invoice misplaced,45874.5
+3871,CLM-2606-02441,2026-06-28,STK0057,CF-E01,Expired,Credited,P.Ghosh,Party says invoice misplaced,30405.35
+3875,CLM-2606-01754,2026-06-29,STK0075,CF-E01,Expired,Credited,P.Ghosh,"Invoice copy not attached, accepted on stockist ledger",21142.3
+3886,CLM-2606-02362,2026-06-30,STK0035,CF-N02,Near expiry,Credited,S.Tiwari,"Inv ref missing, verified on batch",28218.8
+3887,CLM-2606-02583,2026-06-30,STK0130,CF-S02,Near expiry,Credited,V.Reddy,Party says invoice misplaced,2432.3
+3890,CLM-2607-01569,2026-07-01,STK0009,CF-N01,Expired,Credited,R.Malhotra,"Inv ref missing, verified on batch",7663.2
+3893,CLM-2607-02408,2026-07-01,STK0039,CF-N02,Expired,Credited,S.Tiwari,"Invoice copy not attached, accepted on stockist ledger",30486.2
+3894,CLM-2607-02455,2026-07-01,STK0054,CF-E01,Expired,Credited,P.Ghosh,"Inv ref missing, verified on batch",17532.9
+3904,CLM-2607-01744,2026-07-03,STK0051,CF-E01,Near expiry,Credited,P.Ghosh,"Invoice copy not attached, accepted on stockist ledger",116781.6
+3906,CLM-2607-02058,2026-07-03,STK0145,CF-S02,Expired,Credited,V.Reddy,"Inv ref missing, verified on batch",94032.9
+3908,CLM-2607-02631,2026-07-03,STK0138,CF-S02,Expired,Credited,V.Reddy,Party says invoice misplaced,35842.8
+3913,CLM-2607-02278,2026-07-04,STK0129,CF-S02,Near expiry,Credited,V.Reddy,Party says invoice misplaced,6682.0
+3916,CLM-2607-02976,2026-07-04,STK0068,CF-E01,Near expiry,Pending,,,11700.0
+3928,CLM-2607-02516,2026-07-06,STK0089,CF-W01,Expired,Credited,A.Kulkarni,Party says invoice misplaced,1387.26
+3947,CLM-2607-02412,2026-07-09,STK0061,CF-E01,Expired,Credited,P.Ghosh,"Inv ref missing, verified on batch",58548.0
+3949,CLM-2607-04113,2026-07-09,STK0005,CF-N01,Breakage in transit,Credited,R.Malhotra,"Inv ref missing, verified on batch",18594.8
+3956,CLM-2607-04241,2026-07-10,STK0059,CF-E01,Breakage in transit,Credited,P.Ghosh,"Inv ref missing, verified on batch",2568.0
+3963,CLM-2607-02088,2026-07-12,STK0035,CF-N02,Expired,Credited,S.Tiwari,Party says invoice misplaced,2769.9
+3964,CLM-2607-02522,2026-07-13,STK0086,CF-W01,Near expiry,Credited,A.Kulkarni,Party says invoice misplaced,46552.8
+3972,CLM-2607-02951,2026-07-14,STK0019,CF-N01,Expired,Credited,R.Malhotra,Party says invoice misplaced,9391.2
+3982,CLM-2607-02645,2026-07-16,STK0149,CF-S02,Near expiry,Credited,V.Reddy,"Invoice copy not attached, accepted on stockist ledger",60523.5
+3987,CLM-2607-02904,2026-07-17,STK0105,CF-S01,Near expiry,Credited,K.Raman,Party says invoice misplaced,15366.0
+3988,CLM-2607-02906,2026-07-17,STK0116,CF-S01,Near expiry,Pending,,,1283.1
+3990,CLM-2607-04166,2026-07-17,STK0005,CF-N01,Short supply,Credited,R.Malhotra,"Inv ref missing, verified on batch",768.0
+3992,CLM-2607-01853,2026-07-18,STK0081,CF-W01,Near expiry,Credited,A.Kulkarni,Party says invoice misplaced,26132.4
+3998,CLM-2607-04516,2026-07-18,STK0091,CF-W01,Near expiry,Credited,A.Kulkarni,"Inv ref missing, verified on batch",1302.47
+4001,CLM-2607-04097,2026-07-19,STK0020,CF-N01,Short supply,Credited,R.Malhotra,"Inv ref missing, verified on batch",833.0
+4006,CLM-2607-02678,2026-07-20,STK0057,CF-E01,Near expiry,Credited,P.Ghosh,"Invoice copy not attached, accepted on stockist ledger",1155.6
+4010,CLM-2607-02943,2026-07-20,STK0143,CF-S02,Expired,Credited,V.Reddy,Party says invoice misplaced,17448.2
+4013,CLM-2607-04518,2026-07-20,STK0150,CF-S02,Expired,Credited,V.Reddy,"Invoice copy not attached, accepted on stockist ledger",2900.8
+4021,CLM-2607-01575,2026-07-23,STK0010,CF-N01,Near expiry,Credited,R.Malhotra,"Inv ref missing, verified on batch",299912.8
+4023,CLM-2607-02289,2026-07-23,STK0015,CF-N01,Near expiry,Credited,R.Malhotra,"Inv ref missing, verified on batch",35736.1
+4026,CLM-2607-02608,2026-07-23,STK0135,CF-S02,Near expiry,Credited,V.Reddy,"Inv ref missing, verified on batch",2311.2
+4037,CLM-2607-04459,2026-07-25,STK0061,CF-E01,Expired,Credited,P.Ghosh,Party says invoice misplaced,13708.8
+4041,CLM-2607-02039,2026-07-26,STK0140,CF-S02,Expired,Credited,V.Reddy,"Inv ref missing, verified on batch",15782.4
+4043,CLM-2607-02465,2026-07-26,STK0059,CF-E01,Near expiry,Pending,,,33678.0
+4044,CLM-2607-02470,2026-07-26,STK0068,CF-E01,Near expiry,Pending,,,15511.8
+4052,CLM-2607-02253,2026-07-28,STK0112,CF-S01,Expired,Credited,K.Raman,"Invoice copy not attached, accepted on stockist ledger",2874.7
+4054,CLM-2607-02467,2026-07-28,STK0056,CF-E01,Near expiry,Pending,,,26006.9
+4055,CLM-2607-02484,2026-07-28,STK0089,CF-W01,Near expiry,Credited,A.Kulkarni,"Inv ref missing, verified on batch",15716.4
+4058,CLM-2607-01416,2026-07-29,STK0041,CF-N02,Expired,Credited,S.Tiwari,"Inv ref missing, verified on batch",3419.0
+4063,CLM-2607-02401,2026-07-30,STK0043,CF-N02,Expired,Credited,S.Tiwari,Party says invoice misplaced,24054.8
+4066,CLM-2607-02928,2026-07-30,STK0140,CF-S02,Expired,Credited,V.Reddy,"Invoice copy not attached, accepted on stockist ledger",24467.4
+4078,CLM-2607-02507,2026-07-31,STK0090,CF-W01,Near expiry,Credited,A.Kulkarni,"Invoice copy not attached, accepted on stockist ledger",1689.6
+4083,CLM-2607-02948,2026-07-31,STK0007,CF-N01,Expired,Credited,R.Malhotra,Party says invoice misplaced,3806.4
+4089,CLM-2608-02777,2026-08-01,STK0025,CF-N01,Near expiry,Credited,R.Malhotra,Party says invoice misplaced,13986.0
+4102,CLM-2608-02709,2026-08-03,STK0136,CF-S02,Expired,Credited,V.Reddy,Party says invoice misplaced,3978.8
+4107,CLM-2608-03028,2026-08-03,STK0105,CF-S01,Near expiry,Credited,K.Raman,"Invoice copy not attached, accepted on stockist ledger",7754.7
+4109,CLM-2608-02108,2026-08-04,STK0067,CF-E01,Expired,Pending,,,3180.7
+4121,CLM-2608-02512,2026-08-06,STK0087,CF-W01,Near expiry,Credited,A.Kulkarni,Party says invoice misplaced,47277.3
+4123,CLM-2608-02827,2026-08-06,STK0051,CF-E01,Near expiry,Credited,P.Ghosh,"Invoice copy not attached, accepted on stockist ledger",42982.8
+4125,CLM-2608-02965,2026-08-06,STK0118,CF-S01,Near expiry,Credited,K.Raman,"Invoice copy not attached, accepted on stockist ledger",9740.5
+4150,CLM-2608-02688,2026-08-09,STK0079,CF-W01,Expired,Pending,,,4967.4
+4152,CLM-2608-02799,2026-08-09,STK0048,CF-N02,Expired,Credited,S.Tiwari,"Inv ref missing, verified on batch",5054.4
+4153,CLM-2608-02875,2026-08-09,STK0087,CF-W01,Near expiry,Pending,,,7187.7
+4156,CLM-2608-01757,2026-08-10,STK0063,CF-E01,Expired,Credited,P.Ghosh,Party says invoice misplaced,33303.8
+4160,CLM-2608-01609,2026-08-11,STK0020,CF-N01,Expired,Credited,R.Malhotra,"Inv ref missing, verified on batch",389629.8
+4163,CLM-2608-02797,2026-08-11,STK0045,CF-N02,Expired,Pending,,,31137.6
+4173,CLM-2608-02638,2026-08-13,STK0147,CF-S02,Near expiry,Pending,,,41167.3
+4174,CLM-2608-02668,2026-08-13,STK0034,CF-N02,Near expiry,Pending,,,4222.2
+4175,CLM-2608-02788,2026-08-13,STK0002,CF-N01,Expired,Credited,R.Malhotra,"Inv ref missing, verified on batch",17191.2
+4177,CLM-2608-04460,2026-08-13,STK0128,CF-S02,Near expiry,Credited,V.Reddy,"Invoice copy not attached, accepted on stockist ledger",14573.4
+4181,CLM-2608-02257,2026-08-15,STK0145,CF-S02,Expired,Credited,V.Reddy,Party says invoice misplaced,3734.6
+4187,CLM-2608-00115,2026-08-16,STK0091,CF-W01,Near expiry,Credited,A.Kulkarni,Party says invoice misplaced,453.7
+4196,CLM-2608-02639,2026-08-17,STK0146,CF-S02,Near expiry,Pending,,,103141.5
+4197,CLM-2608-02754,2026-08-17,STK0117,CF-S01,Near expiry,Credited,K.Raman,"Invoice copy not attached, accepted on stockist ledger",1799.73
+4200,CLM-2608-01852,2026-08-18,STK0086,CF-W01,Expired,Pending,,,64759.8
+4201,CLM-2608-02511,2026-08-18,STK0076,CF-W01,Near expiry,Pending,,,43230.6
+4206,CLM-2608-02078,2026-08-19,STK0018,CF-N01,Expired,Pending,,,4926.6
+4207,CLM-2608-02938,2026-08-19,STK0145,CF-S02,Near expiry,Credited,V.Reddy,Party says invoice misplaced,46124.4
+4209,CLM-2608-00132,2026-08-20,STK0113,CF-S01,Near expiry,Credited,K.Raman,"Invoice copy not attached, accepted on stockist ledger",4110.6
+4211,CLM-2608-02112,2026-08-20,STK0067,CF-E01,Expired,Credited,P.Ghosh,Party says invoice misplaced,1920.0
+4216,CLM-2608-02619,2026-08-21,STK0138,CF-S02,Near expiry,Pending,,,29046.0
+4219,CLM-2608-02750,2026-08-21,STK0115,CF-S01,Near expiry,Credited,K.Raman,"Invoice copy not attached, accepted on stockist ledger",1036.8
+4220,CLM-2608-02778,2026-08-21,STK0018,CF-N01,Near expiry,Credited,R.Malhotra,Party says invoice misplaced,13461.07
+4226,CLM-2608-04447,2026-08-22,STK0071,CF-E01,Near expiry,Pending,,,21911.4
+4229,CLM-2608-02276,2026-08-23,STK0149,CF-S02,Near expiry,Pending,,,14508.9
+4232,CLM-2608-02644,2026-08-23,STK0141,CF-S02,Near expiry,Pending,,,50757.5
+4239,CLM-2608-02972,2026-08-24,STK0015,CF-N01,Near expiry,Pending,,,20178.2
+4247,CLM-2608-04484,2026-08-25,STK0075,CF-E01,Expired,Pending,,,8504.4
+4249,CLM-2608-01850,2026-08-26,STK0092,CF-W01,Expired,Pending,,,29345.4
+4252,CLM-2608-00016,2026-08-27,STK0055,CF-E01,Near expiry,Pending,,,1989.0
+4257,CLM-2608-04399,2026-08-27,STK0143,CF-S02,Expired,Pending,,,1655.8
+4264,CLM-2608-04485,2026-08-28,STK0143,CF-S02,Expired,Pending,,,31070.6
+4281,CLM-2608-04501,2026-08-30,STK0019,CF-N01,Expired,Pending,,,1661.1
+4286,CLM-2608-02425,2026-08-31,STK0067,CF-E01,Near expiry,Pending,,,63224.4
+4288,CLM-2608-02628,2026-08-31,STK0148,CF-S02,Near expiry,Credited,V.Reddy,Party says invoice misplaced,18114.6
+4290,CLM-2608-02743,2026-08-31,STK0078,CF-W01,Near expiry,Pending,,,1210.4
+4294,CLM-2609-02469,2026-09-01,STK0053,CF-E01,Expired,Pending,,,1174.2
+4298,CLM-2609-02915,2026-09-01,STK0132,CF-S02,Near expiry,Pending,,,1367.6
+4303,CLM-2609-02575,2026-09-02,STK0103,CF-S01,Expired,Pending,,,5749.4
+4314,CLM-2609-02606,2026-09-03,STK0135,CF-S02,Near expiry,Pending,,,60203.2
+4349,CLM-2609-01632,2026-09-07,STK0030,CF-N02,Expired,Pending,,,23948.8
+4350,CLM-2609-02555,2026-09-07,STK0119,CF-S01,Expired,Pending,,,11603.2
+4355,CLM-2609-02845,2026-09-07,STK0053,CF-E01,Near expiry,Pending,,,192.6
+4357,CLM-2609-04095,2026-09-07,STK0036,CF-N02,Breakage in transit,Pending,,,13537.5
+4362,CLM-2609-02780,2026-09-08,STK0021,CF-N01,Near expiry,Pending,,,9324.0
+4367,CLM-2609-02479,2026-09-09,STK0061,CF-E01,Near expiry,Pending,,,58619.4
+4369,CLM-2609-03005,2026-09-09,STK0067,CF-E01,Near expiry,Pending,,,994.7
+4386,CLM-2609-02881,2026-09-11,STK0113,CF-S01,Near expiry,Pending,,,1683.9
+4393,CLM-2609-02182,2026-09-12,STK0024,CF-N01,Expired,Pending,,,15799.2
+4394,CLM-2609-02215,2026-09-12,STK0067,CF-E01,Expired,Pending,,,5747.4
+4412,CLM-2609-04088,2026-09-14,STK0090,CF-W01,Breakage in transit,Pending,,,284.2
+4415,CLM-2609-02476,2026-09-15,STK0069,CF-E01,Expired,Pending,,,108471.3
+4432,CLM-2609-02414,2026-09-17,STK0060,CF-E01,Near expiry,Pending,,,117320.5
+4439,CLM-2609-04051,2026-09-17,STK0063,CF-E01,Breakage in transit,Pending,,,3677.4
+4444,CLM-2609-02710,2026-09-18,STK0014,CF-N01,Near expiry,Pending,,,28308.1
+4446,CLM-2609-02993,2026-09-18,STK0003,CF-N01,Near expiry,Pending,,,13291.2
+4447,CLM-2609-03003,2026-09-18,STK0058,CF-E01,Near expiry,Pending,,,11882.8
+4450,CLM-2609-02549,2026-09-19,STK0122,CF-S01,Near expiry,Pending,,,27950.9
+4455,CLM-2609-04498,2026-09-19,STK0105,CF-S01,Near expiry,Pending,,,4255.2
+4456,CLM-2609-00134,2026-09-20,STK0125,CF-S01,Near expiry,Pending,,,1186.6
+4458,CLM-2609-02471,2026-09-20,STK0067,CF-E01,Expired,Pending,,,32754.0
+4464,CLM-2609-00586,2026-09-21,STK0148,CF-S02,Near expiry,Pending,,,907.4
+4477,CLM-2605-02926,2026-09-22,STK0143,CF-S02,Near expiry,Pending,,,26713.2
+4484,CLM-2609-02597,2026-09-24,STK0150,CF-S02,Near expiry,Pending,,,7459.2
+4487,CLM-2606-02722,2026-09-24,STK0046,CF-N02,Near expiry,Pending,,,2557.8
+4491,CLM-2609-02582,2026-09-25,STK0140,CF-S02,Expired,Pending,,,24135.9
+4496,CLM-2609-02880,2026-09-26,STK0103,CF-S01,Near expiry,Pending,,,9167.9
+4499,CLM-2609-02810,2026-09-27,STK0029,CF-N02,Expired,Pending,,,118809.6
+4507,CLM-2609-02813,2026-09-28,STK0030,CF-N02,Near expiry,Pending,,,2227.2
+4510,CLM-2609-03037,2026-09-28,STK0138,CF-S02,Near expiry,Pending,,,10515.4
+4512,CLM-2605-02655,2026-09-29,STK0009,CF-N01,Near expiry,Pending,,,1705.2
