@@ -62,9 +62,9 @@ Extract period 01-Apr-2024 to 30-Sep-2026; claims mailbox 01 to 16 Oct 2026; mas
 | `stockist_code` | Stockist invoiced | 0 | 156 |  | 01 p3 s5.4 | listed |
 | `sku_code` | SKU invoiced | 0 | 36 |  | 01 p3 s5.4 | listed |
 | `batch_no` | Batch shipped. BLANK = the line was not supplied | 2,628 | 597 |  | 01 p3 s5.4 | documented |
-| `ordered_qty` | Packs ordered. A sales-order line split across batches repeats, with ordered_qty on the FIRST row only; later rows are blank | 3,043 | 4,231 | 37 to 12,992 | 01 p3 s5.4 | documented |
+| `ordered_qty` | Packs ordered. A sales-order line split across batches repeats, with ordered_qty on the FIRST row only; later rows are blank. On scheme lines it INCLUDES the free packs (our reading of the data: invoiced + free = ordered on 10,171 of 10,288 scheme order lines), so packs supplied = invoiced_qty + free_qty | 3,043 | 4,231 | 37 to 12,992 | 01 p3 s5.4 | documented |
 | `invoiced_qty` | Packs invoiced on this row (sum per invoice_no + sku_code to compare with ordered_qty) | 0 | 3,903 | 0 to 9,875 | 01 p3 s5.4 | listed |
-| `free_qty` | Free packs given (free goods), valued at PTS for the 3% rule (R8) | 0 | 848 | 0 to 1,975 | 01 p3 s5.4 | listed |
+| `free_qty` | Free packs given (free goods), valued at PTS for the 3% rule (R8). Counted inside ordered_qty on scheme lines | 0 | 848 | 0 to 1,975 | 01 p3 s5.4 | listed |
 | `pts_inr` | PTS per pack on the invoice; equals sku_master PTS on every row | 0 | 36 | 9.80 to 187.10 | 01 p3 s5.4 | listed |
 | `net_value_inr` | Net invoice value of the row (comma-text in raw, converted) | 0 | 37,818 | 0 to 888,793.50 | 01 p3 s5.4 | listed |
 | `scheme_code` | Scheme per Annexure B of CO-POL-014. NO_SCHEME is OUR label for blank / NA / -; meaning of those three is an OPEN client question | 0 | 19 |  | 01 p3 s5.4 | documented |
