@@ -3,46 +3,157 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Claim check | Project Sankalp</title>
+<title>Claim Check · Project Sankalp</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230a2540'/%3E%3Cpath d='M9 16.5l4.5 4.5L23 11.5' stroke='%2345c3ff' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap">
 <link rel="stylesheet" href="style.css">
+<script>try{var t=localStorage.getItem("cc-theme");document.documentElement.dataset.theme=t||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){document.documentElement.dataset.theme="light"}</script>
 </head>
 <body>
-<main>
-  <h1>Claim check</h1>
-  <p class="sub">Project Sankalp pilot. Read-only: it recommends, Neha Bansal (Controller) decides. Nothing is posted to the ERP.</p>
-
-  <form id="form">
-    <label for="input">Claim number, email id, or pasted email text</label>
-    <textarea id="input" rows="3" maxlength="4000" placeholder="CLM-2608-01778   or   EML-014"></textarea>
-    <div class="row">
-      <button id="go" type="submit">Check claim</button>
-      <select id="emails" aria-label="Sample stockist emails"><option value="">Sample emails…</option></select>
+<header class="top">
+  <div class="top__in">
+    <div class="brand">
+      <span class="brand__mark" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18"><path d="M6 12.5l4 4L18 8" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      <span class="brand__name">Claim Check</span>
+      <span class="brand__sep" aria-hidden="true"></span>
+      <span class="brand__proj">Project Sankalp</span>
+      <span class="chip chip--pilot">Pilot</span>
     </div>
-    <div class="chips" id="chips"></div>
-    <details>
-      <summary>Pasting an email? Add the sender details</summary>
-      <div class="row">
-        <input id="stockist" placeholder="Stockist code, e.g. STK0043" maxlength="12">
-        <input id="received" placeholder="Received date, YYYY-MM-DD" maxlength="10">
-      </div>
-    </details>
-  </form>
+    <div class="top__right">
+      <span class="chip chip--ghost" title="The tool recommends. The Controller decides. Nothing is posted to the ERP.">
+        <svg viewBox="0 0 20 20" width="13" height="13" aria-hidden="true"><rect x="4.5" y="9" width="11" height="8" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M7 9V6.5a3 3 0 016 0V9" fill="none" stroke="currentColor" stroke-width="1.7"/></svg>
+        Read-only
+      </span>
+      <span class="chip chip--ghost" id="sys"><span class="dot" id="sysdot"></span><span id="systext">Connecting</span></span>
+      <button type="button" class="theme" id="theme" aria-label="Switch to dark mode" title="Switch theme"><span class="ico ico--moon"></span><span class="ico ico--sun"></span></button>
+    </div>
+  </div>
+</header>
 
-  <div id="status" role="status" aria-live="polite"></div>
-  <div id="tabs"></div>
-  <section id="out" hidden>
-    <div id="badge"></div>
-    <p id="explain"></p>
-    <ul id="reasons"></ul>
-    <p id="amount"></p>
-    <ul id="notes" class="notes"></ul>
-    <h2>Checks</h2>
-    <div class="scroll"><table id="checks"><thead><tr><th>Rule</th><th>Result</th><th>What was found</th><th>Policy clause</th></tr></thead><tbody></tbody></table></div>
-    <h2>Evidence</h2>
-    <div class="scroll"><table id="evidence"><thead><tr><th>Fact</th><th>File</th><th>Row(s)</th><th>Values</th></tr></thead><tbody></tbody></table></div>
-    <p class="foot" id="foot"></p>
+<main class="wrap">
+  <aside class="side">
+    <form id="form" class="card card--pad" novalidate>
+      <h1 class="title">New check</h1>
+
+      <div class="seg" role="tablist" aria-label="What are you checking?">
+        <button type="button" role="tab" class="seg__btn is-on" aria-selected="true" data-mode="claim" id="tab-claim">Claim no.</button>
+        <button type="button" role="tab" class="seg__btn" aria-selected="false" data-mode="email" id="tab-email">Inbox email</button>
+        <button type="button" role="tab" class="seg__btn" aria-selected="false" data-mode="paste" id="tab-paste">Paste email</button>
+      </div>
+
+      <div class="pane" data-pane="claim">
+        <label class="lbl" for="claimNo">Claim number</label>
+        <div class="search">
+          <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><circle cx="9" cy="9" r="5.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M13.2 13.2L17 17" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          <input id="claimNo" class="in in--mono" autocomplete="off" spellcheck="false" maxlength="20" placeholder="CLM-2608-01778">
+        </div>
+      </div>
+
+      <div class="pane" data-pane="email" hidden>
+        <label class="lbl" for="emails">Inbox email</label>
+        <select id="emails" class="in"><option value="">Choose an email</option></select>
+      </div>
+
+      <div class="pane" data-pane="paste" hidden>
+        <label class="lbl" for="pasted">Email text <span class="lbl__aside"><span id="count">0</span>/4000</span></label>
+        <textarea id="pasted" class="in" rows="6" maxlength="4000" placeholder="Paste the stockist's email"></textarea>
+        <div class="two">
+          <div><label class="lbl" for="stockist">Stockist <span class="lbl__opt">optional</span></label><input id="stockist" class="in in--mono" maxlength="12" placeholder="STK0043" autocomplete="off"></div>
+          <div><label class="lbl" for="received">Received <span class="lbl__opt">optional</span></label><input id="received" class="in" type="date"></div>
+        </div>
+      </div>
+
+      <button id="go" class="btn btn--primary" type="submit"><span class="btn__label">Run checks</span><span class="spin" aria-hidden="true"></span></button>
+
+      <div class="examples">
+        <div class="eyebrow">Examples</div>
+        <ul id="samples"></ul>
+      </div>
+    </form>
+  </aside>
+
+  <section class="main" aria-live="polite">
+    <div id="alert" class="alert" role="alert" hidden></div>
+
+    <div id="empty" class="card empty">
+      <div class="empty__art" aria-hidden="true">
+        <svg viewBox="0 0 64 64" width="56" height="56"><rect x="14" y="8" width="36" height="48" rx="6" fill="currentColor" opacity=".12"/><rect x="14" y="8" width="36" height="48" rx="6" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M23 24h18M23 32h18M23 40h10" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+      </div>
+      <h2 class="empty__h">Run a check to see the recommendation</h2>
+      <p class="empty__p">Every claim gets one of three outcomes.</p>
+      <div class="outcomes">
+        <div class="outcome outcome--ok"><span class="ico ico--ok"></span><b>Credit for review</b><small>All checks pass</small></div>
+        <div class="outcome outcome--hold"><span class="ico ico--hold"></span><b>Hold</b><small>A policy rule failed</small></div>
+        <div class="outcome outcome--np"><span class="ico ico--np"></span><b>Needs a person</b><small>Data can't settle it</small></div>
+      </div>
+    </div>
+
+    <div id="loading" class="card sk" hidden aria-hidden="true">
+      <div class="sk__band"></div>
+      <div class="sk__row"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    </div>
+
+    <div id="out" hidden>
+      <nav id="lines" class="lines" aria-label="Claim lines in this email" hidden></nav>
+
+      <article id="hero" class="card hero">
+        <div class="hero__band">
+          <div class="hero__verdict">
+            <span id="vicon" class="vicon" aria-hidden="true"></span>
+            <div>
+              <div class="eyebrow eyebrow--tint">Recommendation</div>
+              <div id="verdict" class="verdict"></div>
+            </div>
+          </div>
+          <div id="kpi" class="kpi">
+            <div class="eyebrow eyebrow--tint">Amount at issue</div>
+            <div id="amount" class="kpi__v"></div>
+          </div>
+        </div>
+        <div class="hero__meta">
+          <div id="meta" class="meta"></div>
+          <div class="acts">
+            <button type="button" class="ibtn" id="copy" title="Copy summary" aria-label="Copy summary"><svg viewBox="0 0 20 20" width="16" height="16"><rect x="6.5" y="6.5" width="9.5" height="10.5" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M4 13.5V5a2 2 0 012-2h7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+            <button type="button" class="ibtn" id="print" title="Print record" aria-label="Print record"><svg viewBox="0 0 20 20" width="16" height="16"><path d="M6 8V3h8v5M6 14H4V9h12v5h-2M6 12h8v5H6z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></button>
+          </div>
+        </div>
+        <div id="score" class="score"></div>
+      </article>
+
+      <section class="card card--pad">
+        <h3 class="h3">Why</h3>
+        <ol id="reasons" class="reasons"></ol>
+        <div id="infoWrap" class="info" hidden>
+          <div class="eyebrow">Also noted · does not change the outcome</div>
+          <ul id="info" class="reasons reasons--info"></ul>
+        </div>
+      </section>
+
+      <section class="card" id="detail">
+        <div class="tabs" role="tablist">
+          <button type="button" role="tab" class="tab is-on" data-tab="checks" aria-selected="true">Checks <span class="count" id="nChecks"></span></button>
+          <button type="button" role="tab" class="tab" data-tab="claim" aria-selected="false">Claim</button>
+          <button type="button" role="tab" class="tab" data-tab="evidence" aria-selected="false">Evidence <span class="count" id="nEv"></span></button>
+        </div>
+        <div class="tabpane" data-tabpane="checks">
+          <table class="tbl" id="checks"><thead><tr><th class="w-rule">Rule</th><th class="w-res">Result</th><th>Finding</th></tr></thead><tbody></tbody></table>
+        </div>
+        <div class="tabpane" data-tabpane="claim" hidden>
+          <dl id="claim" class="kvgrid"></dl>
+        </div>
+        <div class="tabpane" data-tabpane="evidence" hidden>
+          <table class="tbl" id="evidence"><thead><tr><th class="w-fact">Fact</th><th class="w-src">Source</th><th>Values</th></tr></thead><tbody></tbody></table>
+        </div>
+      </section>
+
+      <p class="fine" id="foot"></p>
+    </div>
   </section>
 </main>
+
+<div id="toast" class="toast" role="status" hidden></div>
 <script src="app.js"></script>
 </body>
 </html>
